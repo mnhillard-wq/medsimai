@@ -59,31 +59,25 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
 <pre id="p-pb">I am a physician educator describing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Help me fill in the form below in full. I will check every line before I use it.
 
-My patient idea: [two to five sentences: who the patient is, the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (nothing yet, write a note, present to a preceptor, or a clinical reasoning discussion with a preceptor), and what you want the student to learn].
+My patient idea: [two to five sentences: who the patient is, the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (write a note, present to an attending, or talk through the patient with an attending), and what you want the student to learn].
 
 Rules:
 1. Keep my headings exactly, in order, so the draft can be read against the form.
-2. Describe what is true and when the patient would say it, in plain clinical language. No dialogue, scripts or quoted lines; you may list the lay words the patient uses.
-3. Fill every background heading in full, even where it has nothing to do with the problem: a student taking a complete history will ask. Keep it ordinary and realistic. Give an age or year for every condition, surgery, life event, pregnancy and screen. Give every medication its dose, frequency, purpose in the patient&#x27;s words, time of day, last dose and start date.
+2. Describe what is true and when the patient would say it, in plain clinical language. Say which facts the patient keeps back until asked, and name the question that brings each one out. No dialogue, scripts or quoted lines; you may list the lay words the patient uses.
+3. Fill every background heading in full, even where it has nothing to do with the problem, and keep it ordinary and realistic. Give an age or year for every condition, surgery, life event, pregnancy and screen.
 4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Where my idea leaves a clinically important choice open, offer two choices marked OPTION A and OPTION B.
-5. Say which facts the patient keeps back until asked, and name the question that brings each one out.
-6. The opening is up to three short points, the problem only: no duration and no feelings. Give exactly one hint the patient offers unasked.
-7. Give exact values with units. Keep every fact consistent with every other fact, with the patient&#x27;s age, and with the timeline.
-8. If the patient is 18 or over, write &quot;not applicable&quot; under Children and adolescents. Write &quot;not applicable&quot; under any other heading that does not apply to this patient.
-9. Name the clinical practice guideline or review that the portrayal and the case follow. Give a PMID, DOI or link only if you can point to the actual source; never make up a citation.
-10. Suggest names, but note that they will be checked against existing cases.
-11. Where a heading asks for more than one item, number the items 1, 2, 3.
-12. Do not include any real patient information.
-13. Give me the completed form as a Word document I can download. If you cannot make a file, write it as plain text with every heading kept, so I can copy it into Word.
-14. Always answer Reasoning and plan. Answer &quot;Preceptor: presentation&quot; only if the student presents to a preceptor, &quot;Preceptor: clinical reasoning discussion&quot; only if the student has that discussion, and &quot;For either preceptor&quot; if either is chosen; otherwise write &quot;not applicable&quot; under those headings.
-15. End with a list headed &quot;For me to check&quot;: a numbered question for me about every fact, dose, value or threshold you are less than sure of, every detail you invented beyond my idea, and every place you chose between options.
+5. Give exact values with units. Keep every fact consistent with every other fact, with the patient&#x27;s age, and with the timeline.
+6. Always answer Reasoning and plan. Answer &quot;Attending: presentation&quot; only if the student presents to an attending, &quot;Attending: talk through the patient&quot; only if the student does that, and &quot;For either attending&quot; if either is chosen. Otherwise write &quot;not applicable&quot; under those headings, and under any other heading that does not apply to this patient, such as Children and adolescents for an adult.
+7. Name the clinical practice guideline or review that the portrayal and the case follow. Give a PMID, DOI or link only if you can point to the actual source; never make up a citation. Do not include any real patient information.
+8. Give me the completed form as a Word document I can download. If you cannot make a file, write it as plain text with every heading kept, so I can copy it into Word.
+9. End with a list headed &quot;For me to check&quot;: a numbered question for me about every fact, dose, value or threshold you are less than sure of, every detail you invented beyond my idea, and every place you chose between options.
 
 Answer under each heading below, in order.
 
 ## The case type
 ### What history will the student take? (Choose one: Focused history; Complete history; Well-child or preventive visit; Pre-rounding on an inpatient.)
 ### How old is the patient? (Choose one: Under 5, a parent answers every question; 5 to 11, a parent leads and the child chimes in; 12 to 17, the teen leads and has time alone; Adult, 18 to 69; Older adult, 70 or over.)
-### What should the student do with what they collect? (Choose all that apply: Nothing yet; Write a patient note; Present to a preceptor; Clinical reasoning discussion with a preceptor.)
+### What should the student do with what they collect? (Choose all that apply: Write a patient note; Present to an attending; Talk through the patient with an attending.)
 
 ## About you and the case
 ### Course or clerkship
@@ -96,7 +90,7 @@ Answer under each heading below, in order.
 (These shape the case, how it is scored, and the feedback the student gets.)
 ### Learner level (Check all that apply. Options: Preclinical; Clerkship; Sub-I prep; Residency prep; Other.)
 ### How the case will be used (Check one. A graded case needs human scoring checks and your sign-off before use. Options: Practice, feedback only; Required, not graded; Counts toward a grade; Other.)
-### What the case should assess (For each goal, say yes or no, and what a strong student does. Goals: Early hypothesis generation, diagnoses considered from the chief concern, before the history; Hypothesis-driven data gathering, questions and exam aimed at telling those diagnoses apart; Problem representation, a summary statement in medical terms; Hypothesis refinement, the differential re-ranked as findings come in, with the can&#x27;t-miss kept in view; Justification of working diagnosis, the leading diagnosis, with the findings for and against; History taking, a complete or focused history, as the case calls for; Communication, rapport, confidentiality, the patient&#x27;s concerns, explaining; Physical examination, the maneuvers and findings that matter; Management reasoning, tests, treatment, urgency and disposition, and why; Note or oral presentation, summary statement, organization, the plan; Other.)
+### What the case should assess (List each goal the case should assess, and what a strong student does for it. Goals: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; History taking; Communication; Physical examination; Management reasoning; Note or oral presentation; Other.)
 ### What students should get better at (What learners get wrong or find hard with this patient. The most useful answer on the form.)
 
 ## Who the patient is
@@ -111,7 +105,6 @@ Answer under each heading below, in order.
 ### Anything about how the patient communicates that we should portray (For example hearing loss, limited English, autism, anxiety, or none.)
 
 ## The presenting problem
-(Describe what is true and when the patient would say it. We write the wording.)
 ### The opening (What the patient says first when asked what brings them in. Up to three short points, the problem only. Leave out how long it has lasted, how they feel about it, and anything the student should have to ask for.)
 ### History of present illness (In time order, from baseline to now: how it started, what they were doing, how it has changed, and where it stands now, with times.)
 ### Location, quality and severity, in the patient&#x27;s words (Where it is, what it feels like, and how bad, as the patient would describe it.)
@@ -130,7 +123,6 @@ Answer under each heading below, in order.
 ### Exposures (optional) (Sick contacts, food, travel, animals, injury, new medicines.)
 
 ## Medical background
-(Fill every area, even what has nothing to do with today: a student taking a complete history will ask, and a missing answer becomes an invented one.)
 ### Past medical history (Each condition with the age at diagnosis, how it was found, treatment, how well controlled, and who manages it. Most adults have two or three; at least one unrelated to today. Numbered.)
 ### Surgeries and hospitalizations (Each with the age or year, the reason, and the outcome.)
 ### Medications (Each with dose, how often, what it is for in the patient&#x27;s words, time of day, last dose, when started, and who gets it. Or none.)
@@ -166,8 +158,7 @@ Answer under each heading below, in order.
 ### Confidential adolescent history (HEEADSSS) (Home, education, eating, activities, drugs, sexuality, suicide and mood, safety. Say what the teen says alone and after confidentiality is discussed, and what changes with a parent present.)
 
 ## Review of systems
-### Positives not already described
-### What the patient denies, by system (Constitutional, skin, head and neck, heart, lungs, gastrointestinal, genitourinary, musculoskeletal, neurologic, psychiatric, endocrine.)
+### What the patient denies, by system (Symptoms the patient has are under Associated symptoms; list here what they deny. Constitutional, skin, head and neck, heart, lungs, gastrointestinal, genitourinary, musculoskeletal, neurologic, psychiatric, endocrine.)
 
 ## Exam and results
 (What the chart shows and what the student finds on examination.)
@@ -177,23 +168,23 @@ Answer under each heading below, in order.
 ### Pending and not yet known (Results still pending, outcomes, anything that has not happened. Never revealed or invented.)
 
 ## Reasoning and plan
-(Answer for every case. The note rubric and any preceptor are built from these, so a note or preceptor can be added later.)
+(Answer for every case. The note rubric and any attending are built from these, so a note or attending can be added later.)
 ### Key differentiating features (The history, exam and test findings that separate the intended diagnosis from the rest. Numbered: 1. History; 2. Exam; 3. Tests.)
 ### Ideal management plan (By problem. Mark the critical actions a learner must not miss. Numbered.)
-### Ideal reasoning (Five numbered parts: 1. Summary statement; 2. Suspected diagnosis and differential; 3. Key findings that decide it; 4. Supporting and refuting findings; 5. Plan and why. The note rubric and any preceptor listen for this reasoning.)
+### Ideal reasoning (Five numbered parts: 1. Summary statement; 2. Suspected diagnosis and differential; 3. Key findings that decide it; 4. Supporting and refuting findings; 5. Plan and why. The note rubric and any attending listen for this reasoning.)
 
-## Preceptor: presentation
-(Only if the student presents to a preceptor. Otherwise skip.)
+## Attending: presentation
+(Only if the student presents to an attending. Otherwise skip.)
 ### What you would ask after the presentation (Most important first. For each: what you need to hear, other answers that also settle it, and your teaching point with its reason if the student cannot get there. Usually the plan for the day; in the ED, the disposition and what happens next. Numbered.)
 ### Anything else the day runs on (Asked once, only if the plan named none of it: pain control, consent, follow-up.)
 
-## Preceptor: clinical reasoning discussion
-(Only if the student has a clinical reasoning discussion with a preceptor, with no full presentation. Otherwise skip.)
+## Attending: talk through the patient
+(Only if the student talks through the patient with an attending, with no full presentation. Otherwise skip.)
 ### Teaching arc (The steps you would take the student through, in order: for example suspected diagnosis and why; differential; red flags; plan; communication or confidentiality; take-home. For each: what you want to hear, and your teaching point if the student cannot get there. Numbered.)
 ### Hypotheticals (Two to five what-if changes to the case for a student doing well, each with how the answer changes. Numbered.)
 
-## For either preceptor
-(Only if either preceptor is attached. Otherwise skip.)
+## For either attending
+(Only if the student presents to or talks through the patient with an attending. Otherwise skip.)
 ### Common errors (The usual wrong or half answers. Numbered.)
 ### Acceptable alternatives (Answers that differ from yours but are defensible. Numbered.)
 ### Unsafe plans (Plans to correct right away, with the reason. Also any that look unsafe but are fine. Numbered.)
@@ -208,7 +199,7 @@ Answer under each heading below, in order.
 ## References and materials
 (Attach files or paste links. No real patient identifiers.)
 ### Case materials to build from (A case presentation, write-up, SP script or teaching case whose findings you want worked into this patient. Say which parts to keep exactly.)
-### Clinical practice guidelines (The guidelines or reviews the case should follow, and any a preceptor should teach from. A link, PMID or DOI, or attach the PDF. Numbered.)
+### Clinical practice guidelines (The guidelines or reviews the case should follow, and any an attending should teach from. A link, PMID or DOI, or attach the PDF. Numbered.)
 ### Anything else
 
 ## For me to check
