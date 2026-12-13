@@ -49,6 +49,7 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 <div class="tabs" role="tablist">
 <button class="tab" role="tab" data-tab="patient" aria-selected="true">Patient to interview</button>
 <button class="tab" role="tab" data-tab="preceptor" aria-selected="false">Case with a preceptor</button>
+<button class="tab" role="tab" data-tab="vignette" aria-selected="false">Case vignette</button>
 </div>
 
 <section id="patient" role="tabpanel">
@@ -300,6 +301,93 @@ Preceptor: [presentation, then answer section A and skip B; or clinical reasonin
 </div></div>
 </section>
 
+<section id="vignette" role="tabpanel" hidden>
+<p class="what">An AI attending tells the case aloud a piece at a time, asks a question after each piece, then gives one what-if twist and three take-home points, in 5 to 10 minutes. There is no patient visit.</p>
+<div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and fill in the vignette form section by section.</p><a class="btn ghost" href="https://mnhillard-wq.github.io/medsimai-forms/vignette-intake/" target="_blank" rel="noopener">Open the vignette form</a></div>
+<div class="step"><div class="num">1</div><div class="sb">
+<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have.</p>
+<div class="promptbox"><div class="promptbar"><span>Case vignette prompt</span><button class="btn sm copy" data-src="p-vg" type="button">Copy prompt</button></div>
+<pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece, then give one what-if twist and three take-home points, in 5 to 10 minutes. The patient is invented. Help me draft the ten sections below. I will check every line before I use it.
+
+My case: [Paste or describe the case: the patient, the setting, what happens, the key findings and results with values, the diagnosis, and what you want students to learn. If you have a written case, case design note or faculty form, paste it here.]
+
+Rules:
+1. Use only facts from my case. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
+2. Plain clinical language, as an attending explains a case to a colleague. No dialogue, no quoted lines, no scripts.
+3. Exact values with units. Keep every fact consistent with the rest of the case and the timeline.
+4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1.
+5. The finding a weaker student misses is never in the opening or in a step&#x27;s This piece tells; the student has to ask for it.
+6. Questions are open: ask the student to sum up, explain or decide. Never put the answer, a diagnosis or the finding to use inside a question.
+7. Each what-if twist changes one fact so a decision changes, stands on its own, and tests the case&#x27;s own learning goal, not a new topic. A twist may not test a cause, danger or finding that any step&#x27;s question or finished answer already covers; if a step asks about dangerous causes, the twists must change something else.
+8. Take-home points are transferable: when you see this, think or do this, and sometimes why. Never about this patient. One short sentence each.
+9. Name the guideline or review a management point follows. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
+10. At least two unsafe plans.
+11. No real patient information.
+
+How to lay out the answer (so I can read it quickly and paste it into the form):
+- Use the ten numbered headings below, exactly, in order, as bold headings.
+- Under each heading, one short labeled line per field, label in bold, for example: **Attending:** Dr. Ames, an emergency medicine attending.
+- Where a section asks for several items, number them (Step 1, Step 2; Twist 1, Twist 2; Point 1, Point 2), each on its own line with its labeled parts beneath it.
+- Use only the fields shown. The one optional field is **This piece tells:** under a step, for the facts the attending gives before that step&#x27;s question.
+- Keep each answer to one or two sentences. No tables, no extra commentary, no introduction or summary.
+- End with a section headed **For me to check**: a numbered list of every fact, value or guideline you are less than sure of, every line you wrote from general knowledge rather than from my case, and every place you chose between options.
+
+**1. Who and where**
+**Attending:** (name, then role and service)
+**Learner level:**
+**Setting and time of day:**
+**What the attending calls the patient:**
+**Patient&#x27;s pronouns:**
+
+**2. The clinical source**
+**Document:** (the case document every fact comes from; &quot;this chat&quot; if none)
+
+**3. How the case opens**
+**Opening:** (two to four spoken sentences the attending says before the first question)
+
+**4. What the student should reason through** (three or four steps, in order)
+Step 1
+**This piece tells:** (optional: the facts the attending gives before this question)
+**Question:**
+**A finished answer contains:**
+(Step 2, Step 3, Step 4 the same way)
+
+**5. The finding a weaker student misses**
+**Finding:** (the one fact that changes the case if nobody asks for it)
+
+**6. What-if twists** (two or three)
+Twist 1
+**What changes:**
+**A good answer:**
+(Twist 2, Twist 3 the same way)
+
+**7. Take-home points** (three)
+Point 1: 
+Point 2: 
+Point 3: 
+
+**8. Unsafe plans**
+1. **Plan:** ... **Reason:** ...
+
+**9. Questions students will ask**
+1. **Question:** ... **Answer:** ... (include the how and why that the case&#x27;s findings invite, and the next test or treatment a student will name)
+
+**10. Not quizzed**
+**Never asked for:** (doses, cutoffs, scores and the like)
+
+**For me to check**
+1.
+</pre></div>
+</div></div>
+<div class="step"><div class="num">2</div><div class="sb">
+<p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
+</div></div>
+<div class="step"><div class="num">3</div><div class="sb">
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
+<p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
+</div></div>
+</section>
+
 <div class="idea"><p><b>Just an idea?</b> <span class="note">Send a few lines about the case or activity you want, and we will follow up.</span></p><a class="btn ghost" href="https://tar-cook-eee.notion.site/7ae20d16e0864fe0bbcb2b8d74a58538" target="_blank" rel="noopener">Send an idea</a></div>
 
 <p style="margin:32px 0 0;font-size:13.5px"><a href="index.html">← Back to the checklist</a></p>
@@ -308,7 +396,7 @@ Preceptor: [presentation, then answer section A and skip B; or clinical reasonin
 function show(t){document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));
  document.querySelectorAll('section[role=tabpanel]').forEach(s=>s.hidden=s.id!==t);}
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.tab);history.replaceState(null,'','#'+b.dataset.tab);}));
-if(['patient','preceptor'].includes(location.hash.slice(1)))show(location.hash.slice(1));
+if(['patient','preceptor','vignette'].includes(location.hash.slice(1)))show(location.hash.slice(1));
 document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',async()=>{
  const t=document.getElementById(btn.dataset.src).textContent;
  try{await navigator.clipboard.writeText(t);}catch(_){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}
