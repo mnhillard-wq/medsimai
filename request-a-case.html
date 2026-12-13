@@ -48,19 +48,19 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 
 <div class="tabs" role="tablist">
 <button class="tab" role="tab" data-tab="patient" aria-selected="true">Patient to interview</button>
-<button class="tab" role="tab" data-tab="preceptor" aria-selected="false">Case with a preceptor</button>
+<button class="tab" role="tab" data-tab="preceptor" aria-selected="false">Written case with a preceptor</button>
 <button class="tab" role="tab" data-tab="vignette" aria-selected="false">Case vignette</button>
 </div>
 
 <section id="patient" role="tabpanel">
-<p class="what">The student interviews and examines an AI patient.</p>
+<p class="what">The student interviews and examines an AI patient. Afterward they can write a note, present to an AI preceptor, or talk through their reasoning with one; the prompt asks what you want, and every case comes with the reasoning and plan so any of these can be added later.</p>
 <div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and complete every field of the full case form.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/42ec24fa4b308140977ffb02ab6cf9aa" target="_blank" rel="noopener">Open the full case form</a></div>
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences.</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
 <pre id="p-pb">I am a physician educator describing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Help me fill in the form below in full. I will check every line before I use it.
 
-My patient idea: [two to five sentences: who the patient is, the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), and what you want the student to learn].
+My patient idea: [two to five sentences: who the patient is, the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (nothing yet, write a note, present to a preceptor, or a clinical reasoning discussion with a preceptor), and what you want the student to learn].
 
 Rules:
 1. Keep my headings exactly, in order, so the draft can be read against the form.
@@ -76,13 +76,15 @@ Rules:
 11. Where a heading asks for more than one item, number the items 1, 2, 3.
 12. Do not include any real patient information.
 13. Give me the completed form as a Word document I can download. If you cannot make a file, write it as plain text with every heading kept, so I can copy it into Word.
-14. End with a list headed &quot;For me to check&quot;: a numbered question for me about every fact, dose, value or threshold you are less than sure of, every detail you invented beyond my idea, and every place you chose between options.
+14. Always answer Reasoning and plan. Answer &quot;Preceptor: presentation&quot; only if the student presents to a preceptor, &quot;Preceptor: clinical reasoning discussion&quot; only if the student has that discussion, and &quot;For either preceptor&quot; if either is chosen; otherwise write &quot;not applicable&quot; under those headings.
+15. End with a list headed &quot;For me to check&quot;: a numbered question for me about every fact, dose, value or threshold you are less than sure of, every detail you invented beyond my idea, and every place you chose between options.
 
 Answer under each heading below, in order.
 
 ## The case type
 ### What history will the student take? (Choose one: Focused history; Complete history; Well-child or preventive visit; Pre-rounding on an inpatient.)
 ### How old is the patient? (Choose one: Under 5, a parent answers every question; 5 to 11, a parent leads and the child chimes in; 12 to 17, the teen leads and has time alone; Adult, 18 to 69; Older adult, 70 or over.)
+### What should the student do with what they collect? (Choose all that apply: Nothing yet; Write a patient note; Present to a preceptor; Clinical reasoning discussion with a preceptor.)
 
 ## About you and the case
 ### Course or clerkship
@@ -175,6 +177,30 @@ Answer under each heading below, in order.
 ### Results the student sees (Exact values with units, and when the student sees them.)
 ### Pending and not yet known (Results still pending, outcomes, anything that has not happened. Never revealed or invented.)
 
+## Reasoning and plan
+(Answer for every case. The note rubric and any preceptor are built from these, so a note or preceptor can be added later.)
+### Key differentiating features (The history, exam and test findings that separate the intended diagnosis from the rest. Numbered: 1. History; 2. Exam; 3. Tests.)
+### Ideal management plan (By problem. Mark the critical actions a learner must not miss. Numbered.)
+### Ideal reasoning (Five numbered parts: 1. Summary statement; 2. Suspected diagnosis and differential; 3. Key findings that decide it; 4. Supporting and refuting findings; 5. Plan and why. The note rubric and any preceptor listen for this reasoning.)
+
+## Preceptor: presentation
+(Only if the student presents to a preceptor. Otherwise skip.)
+### What you would ask after the presentation (Most important first. For each: what you need to hear, other answers that also settle it, and your teaching point with its reason if the student cannot get there. Usually the plan for the day; in the ED, the disposition and what happens next. Numbered.)
+### Anything else the day runs on (Asked once, only if the plan named none of it: pain control, consent, follow-up.)
+
+## Preceptor: clinical reasoning discussion
+(Only if the student has a clinical reasoning discussion with a preceptor, with no full presentation. Otherwise skip.)
+### Teaching arc (The steps you would take the student through, in order: for example suspected diagnosis and why; differential; red flags; plan; communication or confidentiality; take-home. For each: what you want to hear, and your teaching point if the student cannot get there. Numbered.)
+### Hypotheticals (Two to five what-if changes to the case for a student doing well, each with how the answer changes. Numbered.)
+
+## For either preceptor
+(Only if either preceptor is attached. Otherwise skip.)
+### Common errors (The usual wrong or half answers. Numbered.)
+### Acceptable alternatives (Answers that differ from yours but are defensible. Numbered.)
+### Unsafe plans (Plans to correct right away, with the reason. Also any that look unsafe but are fine. Numbered.)
+### Stretch questions (Harder questions for a student who needed no help, each with the answer. Numbered.)
+### Quick facts (Facts a student may ask for (doses, the confirming test, why not another diagnosis), each in a sentence. Numbered.)
+
 ## What the patient knows
 ### Medical words the patient knows, and words they do not
 ### Who the patient says would know the details
@@ -193,13 +219,13 @@ Answer under each heading below, in order.
 <p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Patient to interview</b> as the case type, paste the whole draft (or upload the file), certify and submit. Want a preceptor after the interview? Say so at the end of your draft and we will follow up.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Patient to interview</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 </section>
 
 <section id="preceptor" role="tabpanel" hidden>
-<p class="what">The student reads a written case on MedSimAI, then works through it with an AI preceptor. You choose the kind of preceptor:</p>
+<p class="what">No patient interview: the student reads a written case on MedSimAI, then works through it with an AI preceptor. You choose the kind of preceptor:</p>
 <div class="kinds">
 <div class="kind"><b>Presentation</b>The student presents the whole case; the preceptor asks for what is missing, then gives feedback on structure and reasoning.</div>
 <div class="kind"><b>Clinical reasoning discussion</b>No full presentation; the preceptor takes the student through the reasoning step by step, with what-if questions.</div>
@@ -207,7 +233,7 @@ Answer under each heading below, in order.
 <div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and complete every field of the full case form.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/42ec24fa4b308140977ffb02ab6cf9aa" target="_blank" rel="noopener">Open the full case form</a></div>
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case idea in two to five sentences, and on the Preceptor line choose presentation or clinical reasoning discussion.</p>
-<div class="promptbox"><div class="promptbar"><span>Case with a preceptor prompt</span><button class="btn sm copy" data-src="p-cr" type="button">Copy prompt</button></div>
+<div class="promptbox"><div class="promptbar"><span>Written case with a preceptor prompt</span><button class="btn sm copy" data-src="p-cr" type="button">Copy prompt</button></div>
 <pre id="p-cr">I am a physician educator filling in a case request for a medical education simulation. The patient is invented. Help me draft the sections listed below. I will check every line before I use it.
 
 My case idea: [two to five sentences: the patient, the setting, the clerkship, where the case stands when the student presents, and what you want the student to learn].
@@ -296,7 +322,7 @@ Preceptor: [presentation, then answer section A and skip B; or clinical reasonin
 <p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case with a preceptor</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Written case with a preceptor</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 </section>
