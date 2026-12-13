@@ -47,13 +47,12 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 </header>
 
 <div class="tabs" role="tablist">
-<button class="tab" role="tab" data-tab="patient" aria-selected="true">Patient to interview</button>
-<button class="tab" role="tab" data-tab="preceptor" aria-selected="false">Written case with a preceptor</button>
-<button class="tab" role="tab" data-tab="vignette" aria-selected="false">Case vignette</button>
+<button class="tab" role="tab" data-tab="patient" aria-selected="true">AI-Patient Case</button>
+<button class="tab" role="tab" data-tab="vignette" aria-selected="false">Case Vignette</button>
 </div>
 
 <section id="patient" role="tabpanel">
-<p class="what">The student interviews and examines an AI patient. Afterward they can write a note, present to an AI preceptor, or talk through their reasoning with one; the prompt asks what you want, and every case comes with the reasoning and plan so any of these can be added later.</p>
+<p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note or talks through the patient with an AI attending. The prompt asks which you want and gathers everything either one needs.</p>
 <div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and complete every field of the full case form.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/42ec24fa4b308140977ffb02ab6cf9aa" target="_blank" rel="noopener">Open the full case form</a></div>
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences.</p>
@@ -219,116 +218,14 @@ Answer under each heading below, in order.
 <p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Patient to interview</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>AI-Patient Case</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 </section>
 
-<section id="preceptor" role="tabpanel" hidden>
-<p class="what">No patient interview: the student reads a written case on MedSimAI, then works through it with an AI preceptor. You choose the kind of preceptor:</p>
-<div class="kinds">
-<div class="kind"><b>Presentation</b>The student presents the whole case; the preceptor asks for what is missing, then gives feedback on structure and reasoning.</div>
-<div class="kind"><b>Clinical reasoning discussion</b>No full presentation; the preceptor takes the student through the reasoning step by step, with what-if questions.</div>
-</div>
-<div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and complete every field of the full case form.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/42ec24fa4b308140977ffb02ab6cf9aa" target="_blank" rel="noopener">Open the full case form</a></div>
-<div class="step"><div class="num">1</div><div class="sb">
-<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case idea in two to five sentences, and on the Preceptor line choose presentation or clinical reasoning discussion.</p>
-<div class="promptbox"><div class="promptbar"><span>Written case with a preceptor prompt</span><button class="btn sm copy" data-src="p-cr" type="button">Copy prompt</button></div>
-<pre id="p-cr">I am a physician educator filling in a case request for a medical education simulation. The patient is invented. Help me draft the sections listed below. I will check every line before I use it.
-
-My case idea: [two to five sentences: the patient, the setting, the clerkship, where the case stands when the student presents, and what you want the student to learn].
-
-
-Rules:
-1. Keep my headings exactly, in order, so the draft can be read against the form.
-2. Write in plain clinical language, the way an attending explains a case to a colleague. No dialogue or scripted lines.
-3. Give exact values with units, and a reference range or cutoff when the plan depends on it. Keep every fact consistent with every other fact and with the timeline.
-4. Where my case idea does not settle something, write &quot;not given&quot;, or offer two choices marked OPTION A and OPTION B. Do not add rare or dramatic details I did not ask for.
-5. Name the guideline or review that each management point follows. Give a PMID, DOI or link only if you can point to the actual source; never make up a citation.
-6. State drug doses as weight-based or adult doses with a maximum, and say which guideline they come from.
-7. End with a list headed &quot;For me to check&quot;: every fact, dose or threshold you are less than sure of, and every place you chose between options.
-8. Do not include any real patient information.
-9. Where a heading asks for more than one item, number the items 1, 2, 3.
-
-Answer under each heading below, in order. Write &quot;not given&quot; where my case idea does not settle it.
-Preceptor: [presentation, then answer section A and skip B; or clinical reasoning discussion, then answer B and skip A; or none, then skip both].
-
-## The patient
-### Patient age
-### Setting (Where the encounter happens: clinic, emergency department, inpatient ward, nursery, or other.)
-### Gender identity (Choose one: Male, Female, Nonbinary, Prefers not to say)
-### Chief complaint
-### Source of history (Who gave the history, and how reliable it is.)
-
-## History
-### History of present illness (In time order, from baseline to now, with pertinent positives and negatives.)
-### Past medical and surgical history (Including hospitalizations.)
-### Medications (With doses, including over-the-counter and supplements.)
-### Allergies (With the reaction.)
-### Family history
-### Social history (Home, school or work, substances, and anything else that bears on the case.)
-### Other history (Anything else that applies: immunizations, birth and development, menstrual and sexual history, confidential information.)
-
-## Physical exam
-### Vital signs (With weight if it matters.)
-### Physical exam (By system, as found, with pertinent normals.)
-
-## Data
-### Labs (Exact values with units; the reference range when the plan depends on it.)
-### Imaging (The finding and, if you have it, the read.)
-### Other available information (ECG, prior records, consult notes, treatments given and the course so far.)
-### Pending and not yet known (Results still pending, outcomes, anything that has not happened. Never revealed or invented.)
-
-## Diagnosis
-### Intended diagnosis
-### Differential diagnosis (Ranked, with the can&#x27;t-miss diagnosis marked. For each, what argues for and against it in this patient. Note anything a learner should not rank highly.)
-### Key differentiating features (The history, exam and test findings that separate the intended diagnosis from the rest. Use these numbered parts: 1. History; 2. Exam; 3. Tests.)
-
-## Management
-### Ideal management plan (By problem. Mark the critical actions a learner must not miss.)
-### Where learners struggle (What learners get wrong or find hard with this case. The most useful answer on the form.)
-### Learning objectives (Course objectives this case maps to, with codes if you have them.)
-
-## Ideal reasoning
-### 1. Summary statement (One to three sentences: the patient, the time course, the problem in medical terms, and the findings that set this patient apart.)
-### 2. Suspected diagnosis and differential (The leading diagnosis, and the alternatives in the order this patient&#x27;s findings support.)
-### 3. Key findings that decide it (The finding or findings that decide the case, and how a strong student uses them.)
-### 4. Supporting and refuting findings (At least two findings from this patient that support the leading diagnosis, and for each alternative a finding that raises or lowers it.)
-### 5. Plan and why (What happens now and why, when it is reassessed, and what would change it.)
-
-## A. Presentation preceptor
-### What you would ask after the presentation (Most important first. For each: what you need to hear, other answers that also settle it, and your teaching point with its reason if the student cannot get there. Usually the plan for the day; in the ED, the disposition and what happens next.)
-### Anything else the day runs on (Asked once, only if the plan named none of it.)
-
-## B. Clinical reasoning discussion
-### Teaching arc (Anchor on five or six familiar clinical reasoning steps that this case&#x27;s learning goal needs, such as suspected diagnosis and why, differential, red flags, plan, communication and take-home. Use, rename, drop or add steps as the case needs. For each: what you want to hear, and your teaching point if the student cannot get there.)
-### Hypotheticals (Two to five what-if changes to the case for a student doing well, each with how the answer changes.)
-
-## For either preceptor
-### Common errors (The usual wrong or half answers.)
-### Acceptable alternatives (Answers that differ from yours but are defensible. The preceptor accepts them and moves on.)
-### Unsafe plans (Plans to correct right away, with the reason. Also any that look unsafe but are fine.)
-### Stretch questions (Harder questions for a student who needed no help, each with the answer.)
-### Quick facts (Facts a student may ask for (doses, the confirming test, why not another diagnosis), each in a sentence.)
-
-## References and materials
-### References (The guideline or review the case and plan follow, with a link, PMID or DOI.)
-### Attached or linked (A written case, notes, articles, or a rubric or scoring form you use.)
-### Anything else
-
-</pre></div>
-</div></div>
-<div class="step"><div class="num">2</div><div class="sb">
-<p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
-</div></div>
-<div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Written case with a preceptor</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
-<p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
-</div></div>
-</section>
 
 <section id="vignette" role="tabpanel" hidden>
-<p class="what">An AI attending tells the case aloud a piece at a time, asks a question after each piece, then gives one what-if twist and three take-home points, in 5 to 10 minutes. There is no patient visit.</p>
+<p class="what">An AI attending presents the case step by step, asks a question after each piece, and gives students more information when they ask for it, then a what-if twist and three take-home points, in 5 to 10 minutes.</p>
 <div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and fill in the vignette form section by section.</p><a class="btn ghost" href="https://mnhillard-wq.github.io/medsimai-forms/vignette-intake/" target="_blank" rel="noopener">Open the vignette form</a></div>
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have.</p>
@@ -409,7 +306,7 @@ Point 3:
 <p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case Vignette</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 </section>
@@ -422,7 +319,7 @@ Point 3:
 function show(t){document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));
  document.querySelectorAll('section[role=tabpanel]').forEach(s=>s.hidden=s.id!==t);}
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.tab);history.replaceState(null,'','#'+b.dataset.tab);}));
-if(['patient','preceptor','vignette'].includes(location.hash.slice(1)))show(location.hash.slice(1));
+if(['patient','vignette'].includes(location.hash.slice(1)))show(location.hash.slice(1));
 document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',async()=>{
  const t=document.getElementById(btn.dataset.src).textContent;
  try{await navigator.clipboard.writeText(t);}catch(_){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();}
