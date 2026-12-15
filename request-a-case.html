@@ -55,7 +55,7 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 <p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note or talks through the patient with an AI attending. The prompt asks which you want and gathers everything either one needs.</p>
 <div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and complete every field of the full case form.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/42ec24fa4b308140977ffb02ab6cf9aa" target="_blank" rel="noopener">Open the full case form</a></div>
 <div class="step"><div class="num">1</div><div class="sb">
-<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences.</p>
+<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo; If it stops partway with an error, start a new chat and paste again.</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
 <pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Write a complete case draft under the headings below. I will check every line before it is used.
 
@@ -64,7 +64,7 @@ My patient idea: [two to five sentences: who the patient is, the setting, the pr
 RULES
 
 What to write
-1. Draft now. Do not ask me questions first. Where my idea leaves something open, make the ordinary clinical choice and list it under &quot;For me to check&quot;. Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B.
+1. Draft now. Do not ask me questions first. Keep every fact, value and timeline in my idea exactly as given. Where my idea leaves something open, make the ordinary clinical choice and list it under &quot;For me to check&quot;. Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B.
 2. Describe what is true and when the patient would say it, in plain clinical language. Say which facts the patient keeps back until asked, and name the question that brings each one out. No dialogue, scripts or quoted lines; you may list the lay words the patient uses.
 3. Fill every background heading in full, even where it has nothing to do with the problem, and keep it ordinary and realistic. Give an age or year for every condition, surgery, life event, pregnancy and screen.
 4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Do not make race or ethnicity a clue to the diagnosis.
@@ -79,7 +79,7 @@ How to lay it out
 11. Write the whole draft in this chat, not as a file or a link, with no introduction and no closing summary. If you run out of room, stop at the end of a heading and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
 
 Before you finish
-12. Reread the draft and fix anything that disagrees: ages, years and the timeline; medications against conditions and allergies; vital signs, exam and results against the story and the intended diagnosis; what the patient keeps back against what the opening and the hint give away.
+12. Reread the draft and fix anything that disagrees: every fact against my idea; ages, years and the timeline; medications against conditions and allergies; vital signs, exam and results against the story and the intended diagnosis; what the patient keeps back against what the opening and the hint give away.
 13. End with &quot;For me to check&quot;: a numbered list of short questions I can answer with yes, no or a choice, each naming its heading. Include every dose, value, threshold and guideline statement you are less than sure of; every source you named, saying whether you read it or are recalling it; every OPTION A and OPTION B; and every choice you made that changes what the student must find, reason through or do.
 
 HEADINGS
@@ -174,7 +174,7 @@ HEADINGS
 (What the chart shows and what the student finds on examination.)
 ### Vital signs (With weight if it matters.)
 ### Physical exam (By system, as found, with pertinent normals.)
-### Results the student sees (Exact values with units, and when the student sees them.)
+### Results the student sees (Exact values with units, and when the student sees them. Values and reports only: no scores, criteria or what the results mean.)
 ### Pending and not yet known (Results still pending, outcomes, anything that has not happened. Never revealed or invented.)
 
 ## Reasoning and plan
@@ -228,7 +228,7 @@ HEADINGS
 <p class="what">An AI attending presents the case step by step, asks a question after each piece, and gives students more information when they ask for it, then a what-if twist and three take-home points, in 5 to 10 minutes.</p>
 <div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and fill in the vignette form section by section.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b30815aabf4d02738709b8f" target="_blank" rel="noopener">Open the vignette form</a></div>
 <div class="step"><div class="num">1</div><div class="sb">
-<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have.</p>
+<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo; If it stops partway with an error, start a new chat and paste again.</p>
 <div class="promptbox"><div class="promptbar"><span>Case vignette prompt</span><button class="btn sm copy" data-src="p-vg" type="button">Copy prompt</button></div>
 <pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece, then give one what-if twist and three take-home points, in 5 to 10 minutes. The patient is invented. Draft the ten sections below. I will check every line before it is used.
 
@@ -237,13 +237,13 @@ My case: [Paste or describe the case: the patient, the setting, what happens, th
 RULES
 
 What to write
-1. Draft now. Do not ask me questions first. Use only facts from my case. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
+1. Draft now. Do not ask me questions first. Use only facts from my case, and keep every fact, value and timeline exactly as my case gives it. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
 2. Plain clinical language, as an attending explains a case to a colleague. No dialogue, no quoted lines, no scripts.
 3. Exact values with units, and the reference range where the plan depends on it. Keep every fact consistent with the rest of the case and the timeline.
-4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1.
-5. The finding a weaker student misses is never in the opening or in a step&#x27;s This piece tells; the student has to ask for it.
-6. Questions are open: ask the student to sum up, explain or decide. Never put the answer, a diagnosis or the finding to use inside a question.
-7. Each what-if twist changes one fact so a decision changes, stands on its own, and tests the case&#x27;s own learning goal, not a new topic. A twist may not test a cause, danger or finding that any step&#x27;s question or finished answer already covers; if a step asks about dangerous causes, the twists must change something else.
+4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1. The steps then reveal the case in layers, in order: history, then exam and vital signs, then results. No results come before the step that asks about them.
+5. Choose the finding a weaker student misses before you write the steps. It is never in the opening or in any step&#x27;s This piece tells; the student has to ask for it.
+6. Questions are open: ask the student to sum up, explain or decide. Never put the answer, a diagnosis or the finding to use inside a question. A finished answer never needs anything listed under Not quizzed.
+7. Each what-if twist changes one fact so a decision changes, stands on its own, and tests the case&#x27;s own learning goal, not a new topic. A twist may not test a cause, danger or finding that any step&#x27;s question or finished answer already covers; if a step asks about dangerous causes, the twists must change something else. For example, if a step asks the student to tell two diagnoses apart, no twist turns on telling those two apart.
 8. Take-home points are transferable: when you see this, think or do this, and sometimes why. Never about this patient. One short sentence each.
 9. Name the guideline or review a management point follows, with its organization and year. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
 10. At least two unsafe plans.
@@ -258,7 +258,7 @@ How to lay it out
 17. Write the whole draft in this chat, not as a file or a link. If you run out of room, stop at the end of a section and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
 
 Before you finish
-18. Reread the draft and fix it against these counts and rules: three or four steps; two or three twists; three take-home points; at least two unsafe plans; at most three numbers in the opening; the missed finding absent from the opening and from every This piece tells; no question that holds its own answer; no twist that repeats a step.
+18. Reread the draft and fix it against these counts and rules: three or four steps; two or three twists; three take-home points; at least two unsafe plans; at most three numbers in the opening; the missed finding absent from the opening and from every This piece tells; no question that holds its own answer; no twist that repeats a step; every fact as my case gives it; layers in order, with no results before the step that asks about them; nothing from Not quizzed in a finished answer.
 19. End with a section headed **For me to check**: a numbered list of short questions I can answer with yes, no or a choice, each naming its section. Include every fact, value or guideline you are less than sure of; every source you named, saying whether you read it or are recalling it; every line you wrote from general knowledge rather than from my case; and every OPTION A and OPTION B.
 
 SECTIONS
