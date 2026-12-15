@@ -57,29 +57,39 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences.</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
-<pre id="p-pb">I am a physician educator describing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Help me fill in the form below in full. I will check every line before I use it.
+<pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Write a complete case draft under the headings below. I will check every line before it is used.
 
 My patient idea: [two to five sentences: who the patient is, the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (write a note, present to an attending, or talk through the patient with an attending), and what you want the student to learn].
 
-Rules:
-1. Keep my headings exactly, in order, so the draft can be read against the form.
+RULES
+
+What to write
+1. Draft now. Do not ask me questions first. Where my idea leaves something open, make the ordinary clinical choice and list it under &quot;For me to check&quot;. Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B.
 2. Describe what is true and when the patient would say it, in plain clinical language. Say which facts the patient keeps back until asked, and name the question that brings each one out. No dialogue, scripts or quoted lines; you may list the lay words the patient uses.
 3. Fill every background heading in full, even where it has nothing to do with the problem, and keep it ordinary and realistic. Give an age or year for every condition, surgery, life event, pregnancy and screen.
-4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Where my idea leaves a clinically important choice open, offer two choices marked OPTION A and OPTION B.
-5. Give exact values with units. Keep every fact consistent with every other fact, with the patient&#x27;s age, and with the timeline.
-6. Always answer Reasoning and plan. Answer &quot;Attending: presentation&quot; only if the student presents to an attending, &quot;Attending: talk through the patient&quot; only if the student does that, and &quot;For either attending&quot; if either is chosen. Otherwise write &quot;not applicable&quot; under those headings, and under any other heading that does not apply to this patient, such as Children and adolescents for an adult.
-7. Name the clinical practice guideline or review that the portrayal and the case follow. Give a PMID, DOI or link only if you can point to the actual source; never make up a citation. Do not include any real patient information.
-8. Give me the completed form as a Word document I can download. If you cannot make a file, write it as plain text with every heading kept, so I can copy it into Word.
-9. End with a list headed &quot;For me to check&quot;: a numbered question for me about every fact, dose, value or threshold you are less than sure of, every detail you invented beyond my idea, and every place you chose between options.
+4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Do not make race or ethnicity a clue to the diagnosis.
+5. Give exact values with units, and the reference range where a value is abnormal or the plan depends on it. Give every drug with its dose, route and frequency; for a child, the weight-based dose and its maximum.
+6. Give times as ages or as time before the visit (two days ago, at age 34), not calendar dates. For the date of birth, state the visit date you assumed and a birth date that matches the age.
+7. Name the clinical practice guideline or review that the portrayal and the plan follow, with its organization and year. Give a PMID, DOI or link only if you can point to the actual source; never make up a citation. Do not include any real patient information.
 
-Answer under each heading below, in order.
+How to lay it out
+8. Use my headings exactly, in order, and answer every one. Under each heading write only the answer; do not repeat the guidance in parentheses.
+9. Make it quick to skim: short lines, a numbered list wherever a heading asks for several items, and no tables. Only the history of present illness and the portrayal sketch run as short paragraphs. Where a heading says choose, give the choice alone.
+10. Always answer Reasoning and plan. Answer &quot;Attending: presentation&quot; only if the student presents to an attending, &quot;Attending: talk through the patient&quot; only if the student does that, and &quot;For either attending&quot; if either is chosen. Where a whole section does not apply, such as Children and adolescents for an adult, keep its heading and write &quot;Not applicable&quot; once, without its subheadings. Where a single heading does not apply, write &quot;Not applicable&quot; under it.
+11. Write the whole draft in this chat, not as a file or a link, with no introduction and no closing summary. If you run out of room, stop at the end of a heading and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
+
+Before you finish
+12. Reread the draft and fix anything that disagrees: ages, years and the timeline; medications against conditions and allergies; vital signs, exam and results against the story and the intended diagnosis; what the patient keeps back against what the opening and the hint give away.
+13. End with &quot;For me to check&quot;: a numbered list of short questions I can answer with yes, no or a choice, each naming its heading. Include every dose, value, threshold and guideline statement you are less than sure of; every source you named, saying whether you read it or are recalling it; every OPTION A and OPTION B; and every choice you made that changes what the student must find, reason through or do.
+
+HEADINGS
 
 ## The case type
 ### What history will the student take? (Choose one: Focused history; Complete history; Well-child or preventive visit; Pre-rounding on an inpatient.)
 ### How old is the patient? (Choose one: Under 5, a parent answers every question; 5 to 11, a parent leads and the child chimes in; 12 to 17, the teen leads and has time alone; Adult, 18 to 69; Older adult, 70 or over.)
 ### What should the student do with what they collect? (Choose all that apply: Write a patient note; Present to an attending; Talk through the patient with an attending.)
 
-## About you and the case
+## About the case
 ### Course or clerkship
 ### Case title (Leave the diagnosis out if learners should find it.)
 ### Setting (Clinic, emergency department, inpatient ward, nursery, or other.)
@@ -88,13 +98,13 @@ Answer under each heading below, in order.
 
 ## What the case is for
 (These shape the case, how it is scored, and the feedback the student gets.)
-### Learner level (Check all that apply. Options: Preclinical; Clerkship; Sub-I prep; Residency prep; Other.)
-### How the case will be used (Check one. A graded case needs human scoring checks and your sign-off before use. Options: Practice, feedback only; Required, not graded; Counts toward a grade; Other.)
-### What the case should assess (List each goal the case should assess, and what a strong student does for it. Goals: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; History taking; Communication; Physical examination; Management reasoning; Note or oral presentation; Other.)
-### What students should get better at (What learners get wrong or find hard with this patient. The most useful answer on the form.)
+### Learner level (Choose all that apply: Preclinical; Clerkship; Sub-I prep; Residency prep; Other.)
+### How the case will be used (Choose one: Practice, feedback only; Required, not graded; Counts toward a grade; Other. A graded case needs human scoring checks and faculty sign-off before use.)
+### What the case should assess (Each goal the case should assess, and what a strong student does for it. Goals: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; History taking; Communication; Physical examination; Management reasoning; Note or oral presentation; Other.)
+### What students should get better at (What learners get wrong or find hard with this patient. The most useful answer in the draft.)
 
 ## Who the patient is
-(Suggest names if you like. We check every name against the cases already built and offer another if it is taken.)
+(Suggest names. Every name is checked later against the cases already built.)
 ### Chart name (Full legal name, as on the chart.)
 ### Name they go by (Often a nickname not on the chart. Given only when the student asks.)
 ### Age and date of birth
@@ -102,7 +112,7 @@ Answer under each heading below, in order.
 ### Work or school
 ### Language and health literacy
 ### Portrayal sketch (Four or five lines: life context, personality, how they act when uncomfortable or embarrassed, and how they talk.)
-### Anything about how the patient communicates that we should portray (For example hearing loss, limited English, autism, anxiety, or none.)
+### Anything about how the patient communicates that should be portrayed (For example hearing loss, limited English, autism, anxiety, or none.)
 
 ## The presenting problem
 ### The opening (What the patient says first when asked what brings them in. Up to three short points, the problem only. Leave out how long it has lasted, how they feel about it, and anything the student should have to ask for.)
@@ -146,8 +156,8 @@ Answer under each heading below, in order.
 ### Immunizations (Overall status; flu; COVID; tetanus; others for age; anything declined, and reactions.)
 
 ## Children and adolescents
-(Under 18 only. Skip this section for adults.)
-### Who gives the history? (Check one. Options: A parent answers every question (usually under 5); A parent leads and the child chimes in (usually 5 to 11); The teen leads and has time alone (usually 12 to 17).)
+(Under 18 only.)
+### Who gives the history? (Choose one: A parent answers every question (usually under 5); A parent leads and the child chimes in (usually 5 to 11); The teen leads and has time alone (usually 12 to 17).)
 ### Caregiver, and who is in the room (Name, relationship and age of each caregiver, and who is present when.)
 ### What only the child can say (younger children) (Anything the child knows that the parent does not, and what it takes to get it.)
 ### Pregnancy and birth
@@ -171,22 +181,22 @@ Answer under each heading below, in order.
 (Answer for every case. The note rubric and any attending are built from these, so a note or attending can be added later.)
 ### Key differentiating features (The history, exam and test findings that separate the intended diagnosis from the rest. Numbered: 1. History; 2. Exam; 3. Tests.)
 ### Ideal management plan (By problem. Mark the critical actions a learner must not miss. Numbered.)
-### Ideal reasoning (Five numbered parts: 1. Summary statement; 2. Suspected diagnosis and differential; 3. Key findings that decide it; 4. Supporting and refuting findings; 5. Plan and why. The note rubric and any attending listen for this reasoning.)
+### Ideal reasoning (Five numbered parts: 1. Summary statement; 2. Suspected diagnosis and differential; 3. Key findings that decide it; 4. Supporting and refuting findings; 5. Plan and why.)
 
 ## Attending: presentation
-(Only if the student presents to an attending. Otherwise skip.)
-### What you would ask after the presentation (Most important first. For each: what you need to hear, other answers that also settle it, and your teaching point with its reason if the student cannot get there. Usually the plan for the day; in the ED, the disposition and what happens next. Numbered.)
+(Only if the student presents to an attending.)
+### What the attending asks after the presentation (Most important first. For each: what the attending needs to hear, other answers that also settle it, and the teaching point with its reason if the student cannot get there. Usually the plan for the day; in the ED, the disposition and what happens next. Numbered.)
 ### Anything else the day runs on (Asked once, only if the plan named none of it: pain control, consent, follow-up.)
 
 ## Attending: talk through the patient
-(Only if the student talks through the patient with an attending, with no full presentation. Otherwise skip.)
-### Teaching arc (The steps you would take the student through, in order: for example suspected diagnosis and why; differential; red flags; plan; communication or confidentiality; take-home. For each: what you want to hear, and your teaching point if the student cannot get there. Numbered.)
+(Only if the student talks through the patient with an attending, with no full presentation.)
+### Teaching arc (The steps the attending takes the student through, in order: for example suspected diagnosis and why; differential; red flags; plan; communication or confidentiality; take-home. For each: what the attending wants to hear, and the teaching point if the student cannot get there. Numbered.)
 ### Hypotheticals (Two to five what-if changes to the case for a student doing well, each with how the answer changes. Numbered.)
 
 ## For either attending
-(Only if the student presents to or talks through the patient with an attending. Otherwise skip.)
+(Only if the student presents to or talks through the patient with an attending.)
 ### Common errors (The usual wrong or half answers. Numbered.)
-### Acceptable alternatives (Answers that differ from yours but are defensible. Numbered.)
+### Acceptable alternatives (Answers that differ from the ideal but are defensible. Numbered.)
 ### Unsafe plans (Plans to correct right away, with the reason. Also any that look unsafe but are fine. Numbered.)
 ### Stretch questions (Harder questions for a student who needed no help, each with the answer. Numbered.)
 ### Quick facts (Facts a student may ask for (doses, the confirming test, why not another diagnosis), each in a sentence. Numbered.)
@@ -197,9 +207,8 @@ Answer under each heading below, in order.
 ### Questions the patient asks if invited
 
 ## References and materials
-(Attach files or paste links. No real patient identifiers.)
-### Case materials to build from (A case presentation, write-up, SP script or teaching case whose findings you want worked into this patient. Say which parts to keep exactly.)
-### Clinical practice guidelines (The guidelines or reviews the case should follow, and any an attending should teach from. A link, PMID or DOI, or attach the PDF. Numbered.)
+### Case materials I gave you (Anything I pasted or attached with my idea, and which parts you kept exactly. Otherwise &quot;None given&quot;.)
+### Clinical practice guidelines (The guidelines or reviews the case follows, and any an attending should teach from, each with organization and year. Numbered.)
 ### Anything else
 
 ## For me to check
@@ -221,30 +230,38 @@ Answer under each heading below, in order.
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have.</p>
 <div class="promptbox"><div class="promptbar"><span>Case vignette prompt</span><button class="btn sm copy" data-src="p-vg" type="button">Copy prompt</button></div>
-<pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece, then give one what-if twist and three take-home points, in 5 to 10 minutes. The patient is invented. Help me draft the ten sections below. I will check every line before I use it.
+<pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece, then give one what-if twist and three take-home points, in 5 to 10 minutes. The patient is invented. Draft the ten sections below. I will check every line before it is used.
 
 My case: [Paste or describe the case: the patient, the setting, what happens, the key findings and results with values, the diagnosis, and what you want students to learn. If you have a written case, case design note or faculty form, paste it here.]
 
-Rules:
-1. Use only facts from my case. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
+RULES
+
+What to write
+1. Draft now. Do not ask me questions first. Use only facts from my case. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
 2. Plain clinical language, as an attending explains a case to a colleague. No dialogue, no quoted lines, no scripts.
-3. Exact values with units. Keep every fact consistent with the rest of the case and the timeline.
+3. Exact values with units, and the reference range where the plan depends on it. Keep every fact consistent with the rest of the case and the timeline.
 4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1.
 5. The finding a weaker student misses is never in the opening or in a step&#x27;s This piece tells; the student has to ask for it.
 6. Questions are open: ask the student to sum up, explain or decide. Never put the answer, a diagnosis or the finding to use inside a question.
 7. Each what-if twist changes one fact so a decision changes, stands on its own, and tests the case&#x27;s own learning goal, not a new topic. A twist may not test a cause, danger or finding that any step&#x27;s question or finished answer already covers; if a step asks about dangerous causes, the twists must change something else.
 8. Take-home points are transferable: when you see this, think or do this, and sometimes why. Never about this patient. One short sentence each.
-9. Name the guideline or review a management point follows. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
+9. Name the guideline or review a management point follows, with its organization and year. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
 10. At least two unsafe plans.
 11. No real patient information.
 
-How to lay out the answer (so I can read it quickly and paste it into the form):
-- Use the ten numbered headings below, exactly, in order, as bold headings.
-- Under each heading, one short labeled line per field, label in bold, for example: **Attending:** Dr. Ames, an emergency medicine attending.
-- Where a section asks for several items, number them (Step 1, Step 2; Twist 1, Twist 2; Point 1, Point 2), each on its own line with its labeled parts beneath it.
-- Use only the fields shown. The one optional field is **This piece tells:** under a step, for the facts the attending gives before that step&#x27;s question.
-- Keep each answer to one or two sentences. No tables, no extra commentary, no introduction or summary.
-- End with a section headed **For me to check**: a numbered list of every fact, value or guideline you are less than sure of, every line you wrote from general knowledge rather than from my case, and every place you chose between options.
+How to lay it out
+12. Use the ten numbered headings below, exactly, in order, as bold headings.
+13. Under each heading, one short labeled line per field, label in bold, for example: **Attending:** Dr. Ames, an emergency medicine attending. Write only the answer; do not repeat the guidance in parentheses.
+14. Where a section asks for several items, number them (Step 1, Step 2; Twist 1, Twist 2; Point 1, Point 2), each on its own line with its labeled parts beneath it.
+15. Use only the fields shown. The one optional field is **This piece tells:** under a step, for the facts the attending gives before that step&#x27;s question.
+16. Keep each answer to one or two sentences. No tables, no extra commentary, no introduction or summary.
+17. Write the whole draft in this chat, not as a file or a link. If you run out of room, stop at the end of a section and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
+
+Before you finish
+18. Reread the draft and fix it against these counts and rules: three or four steps; two or three twists; three take-home points; at least two unsafe plans; at most three numbers in the opening; the missed finding absent from the opening and from every This piece tells; no question that holds its own answer; no twist that repeats a step.
+19. End with a section headed **For me to check**: a numbered list of short questions I can answer with yes, no or a choice, each naming its section. Include every fact, value or guideline you are less than sure of; every source you named, saying whether you read it or are recalling it; every line you wrote from general knowledge rather than from my case; and every OPTION A and OPTION B.
+
+SECTIONS
 
 **1. Who and where**
 **Attending:** (name, then role and service)
