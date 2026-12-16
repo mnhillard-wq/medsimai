@@ -22,6 +22,9 @@ header{border-bottom:1px solid var(--gray-200);padding-bottom:20px;margin-bottom
 .kind b{display:block;color:var(--gray-800);font-size:14px}
 .self{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid var(--gray-200);border-radius:8px;background:var(--gray-50);padding:12px 16px;margin:0 0 26px;font-size:14px}
 .self p{margin:0}
+.self.alt{margin:8px 0 0}
+.dl{display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
+.dl .btn{text-align:center}
 .step{display:flex;gap:14px;margin:0 0 26px}
 .num{flex:0 0 28px;height:28px;border-radius:50%;background:var(--blue-600);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
 .sb{flex:1;min-width:0} .sb p{margin:0 0 10px}
@@ -53,7 +56,7 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 
 <section id="patient" role="tabpanel">
 <p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note or talks through the patient with an AI attending. The prompt asks which you want and gathers everything either one needs.</p>
-<div class="self"><p><b>Prefer to write it all yourself?</b> Skip the steps below and complete every field of the full case form.</p><a class="btn ghost" href="https://tar-cook-eee.notion.site/42ec24fa4b308140977ffb02ab6cf9aa" target="_blank" rel="noopener">Open the full case form</a></div>
+
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo; If it stops partway with an error, start a new chat and paste again.</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
@@ -197,9 +200,10 @@ HEADINGS
 <p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>AI-Patient Case</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>AI-Patient Case</b> as the case type, upload the draft as a Word or PDF file, certify and submit. Drafts are too long for a text box: copy the AI tool’s whole answer into a new Word document, or save the chat as a PDF, before you send it.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
+<div class="self alt"><div><p><b>Prefer to fill in a form by hand?</b> Download the paper form: the same headings as the prompt, with examples. Fill in Part 1, the key details, and as much of Part 2 as you can. Scan the pages as one PDF and send it with the AI draft form, choosing <b>AI-Patient Case</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_AI-Patient_Case_Paper_Form.pdf" download>Paper form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
 </section>
 
 
@@ -293,7 +297,7 @@ Point 3:
 <p><b>Check the draft.</b> Read every line, answer the "For me to check" list at the end, and fix anything that is wrong. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, paste the whole draft (or upload the file), certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, upload the draft as a Word or PDF file, certify and submit. Drafts are too long for a text box: copy the AI tool’s whole answer into a new Word document, or save the chat as a PDF, before you send it.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 </section>
