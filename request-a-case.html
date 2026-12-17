@@ -211,11 +211,11 @@ HEADINGS
 
 
 <section id="vignette" role="tabpanel" hidden>
-<p class="what">An AI attending presents the case step by step, asks a question after each piece, and gives students more information when they ask for it, then a hypothetical and three take-home points, in 5 to 10 minutes.</p>
+<p class="what">An AI attending presents the case step by step, asks a question after each piece, and gives students more information when they ask for it, until they reach the diagnosis and its management. Then a physiology question, a getting-worse hypothetical, a push-further question and three take-home points, in 5 to 10 minutes.</p>
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
 <div class="promptbox"><div class="promptbar"><span>Case vignette prompt</span><button class="btn sm copy" data-src="p-vg" type="button">Copy prompt</button></div>
-<pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece, give more information when the student asks, then give one hypothetical and three take-home points, in 5 to 10 minutes. The patient is invented. Draft the ten sections below. I will check every line before it is used.
+<pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece and give more information when the student asks, until the student has reached the diagnosis and its management. Then it asks a physiology question, a getting-worse hypothetical and a push-further question, and gives three take-home points, all in 5 to 10 minutes. The patient is invented. Draft the twelve sections below. I will check every line before it is used.
 
 My case: [Paste or describe the case: the patient, the setting, what happens, the key findings and results with values, the diagnosis, and what you want students to learn. If you have a written case, case design note or faculty form, paste it here.]
 
@@ -225,26 +225,28 @@ What to write
 1. Draft now. Do not ask me questions first. Use only facts from my case, and keep every fact, value and timeline exactly as my case gives it. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
 2. Plain clinical language, as an attending explains a case to a colleague. No dialogue, no quoted lines, no scripts.
 3. Exact values with units, and the reference range where the plan depends on it. Keep every fact consistent with the rest of the case and the timeline.
-4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1. The steps then reveal the case in layers, in order: history, then exam and vital signs, then results. No results come before the step that asks about them.
-5. The steps practise the reasoning goals in section 2. Choose the goals that fit my case if I have not named them.
+4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1. The steps then reveal the case in layers, in order: history, then exam and vital signs, then results. No results come before the step that asks about them. The steps build to the diagnosis, weighed against at least one other, and end with its management.
+5. The steps and the questions after them practise the reasoning goals in section 2. Choose the goals that fit my case if I have not named them.
 6. Questions are open: ask the student to sum up, explain or decide. Never put the answer or a diagnosis inside a question. An ideal learner response never needs anything listed under Not quizzed.
-7. Each hypothetical changes one fact about the patient or the course so that the plan itself changes; if the plan would stay the same, change a different fact. It stands on its own and tests the case&#x27;s own learning goal, not a new topic: no drug allergy, unavailable drug or pending result unless my case teaches it. A hypothetical may not test a cause, danger or finding that any step&#x27;s question or ideal learner response already covers; if a step asks about dangerous causes, the hypotheticals must change something else. For example, if a step asks the student to tell two diagnoses apart, no hypothetical turns on telling those two apart.
-8. Take-home points are transferable: when you see this, think or do this, and sometimes why. Never about this patient. One short sentence each.
-9. Name the guideline or review a management point follows, with its organization and year. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
-10. At least two unsafe plans.
-11. No real patient information.
+7. The physiology question asks how the body produces something this patient feels or shows, and grows from this patient&#x27;s findings: a mechanism, never a dose, a cutoff or a list to recite, and nothing a step already teaches.
+8. Hypothetical 1 is getting worse, and is always written: the same patient hours or days later, sicker, told as two or three signs a nurse or family member would notice, with no more than three numbers. It starts from the case as told. Its ideal learner response names what is going wrong, that the patient is seen at once or help is called, and the first step.
+9. Hypothetical 2 is optional and changes one fact about the patient or the course so that the plan itself changes; if the plan would stay the same, change a different fact. It stands on its own and tests the case&#x27;s own learning goal, not a new topic: no drug allergy, unavailable drug or pending result unless my case teaches it.
+10. Neither hypothetical, the physiology question nor the push-further question may test a cause, danger or finding that any step&#x27;s question or ideal learner response already covers. For example, if a step asks the student to tell two diagnoses apart, nothing after the steps turns on telling those two apart.
+11. The push-further question takes a strong student further on one thing that matters for this patient: a sign or maneuver to look for, or how far a test can be trusted (what it misses, what a normal result does not rule out). Never name that sign or test in a step, an ideal learner response before it, or an anticipated question, and do not list it, or signs, maneuvers or test accuracy in general, under Not quizzed. Give a sensitivity or specificity only where the decision rests on it, in plain words, such as about three in ten, and only from a source you name.
+12. Take-home points are transferable: when you see this, think or do this, and sometimes why. Never about this patient. One short sentence each. One of the three tells the diagnosis apart from its nearest neighbor, such as biliary colic from cholecystitis.
+13. Name the guideline or review a management point follows, with its organization and year. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
+14. At least two unsafe plans.
+15. No real patient information.
 
 How to lay it out
-12. Use the ten numbered headings below, exactly, in order, as bold headings.
-13. Under each heading, one short labeled line per field, label in bold, for example: **Setting and time of day:** Emergency department, late evening. Write only the answer; do not repeat the guidance in parentheses.
-14. Where a section asks for several items, number them (Step 1, Step 2; Hypothetical 1, Hypothetical 2; Point 1, Point 2; Question 1, Question 2), each on its own line with its labeled parts beneath it.
-15. Use only the fields shown. The one optional field is **This piece tells:** under a step, for the facts the attending gives before that step&#x27;s question; each step has it at most once.
-16. Keep each answer to one or two sentences. No tables, no extra commentary, no introduction or summary.
-17. Write the whole draft in this chat, not as a file or a link. If you run out of room, stop at the end of a section and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
+16. Use the twelve numbered headings below, exactly, in order, as bold headings.
+17. Under each heading, one short labeled line per field, label in bold, for example: **Setting and time of day:** Emergency department, late evening. Write only the answer; do not repeat the guidance in parentheses. Where a section asks for several items, number them (Step 1, Step 2; Hypothetical 1, Hypothetical 2; Point 1, Point 2; Question 1, Question 2), each on its own line with its labeled parts beneath it.
+18. Use only the fields shown. The one optional field is **This piece tells:** under a step, for the facts the attending gives before that step&#x27;s question; each step has it at most once. Keep each answer to one or two sentences. No tables, no extra commentary, no introduction or summary.
+19. Write the whole draft in this chat, not as a file or a link. If you run out of room, stop at the end of a section and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
 
 Before you finish
-18. Reread the draft and fix it against these counts and rules: three or four steps; two or three hypotheticals; three take-home points; at least two unsafe plans; three or four anticipated questions; at most three numbers in the opening; no question that holds its own answer; every hypothetical changes the plan and none repeats a step; every fact as my case gives it; layers in order, with no results before the step that asks about them; nothing from Not quizzed, such as a dose, interval or cutoff, in an ideal learner response.
-19. End with a section headed **For me to check**: a numbered list of at most 15 short questions I can answer with yes, no or a choice, each naming its section. Cover every fact, value or guideline you are less than sure of; every source you named, saying whether you read it or are recalling it; every line you wrote from general knowledge rather than from my case; and every OPTION A and OPTION B. Group related items into one question; do not ask me to approve the format, the counts or the reasoning goals.
+20. Reread the draft and fix it against these counts and rules: three or four steps, ending with management; one physiology question; Hypothetical 1, getting worse, always, and Hypothetical 2, one change, at most once; one push-further question; three take-home points, one telling the diagnosis from its nearest neighbor; at least two unsafe plans; three or four anticipated questions; at most three numbers in the opening; no question that holds its own answer; Hypothetical 2, if written, changes the plan; nothing after the steps repeats a step; the push-further sign or test not named before it and not under Not quizzed; every fact as my case gives it; layers in order, with no results before the step that asks about them; nothing from Not quizzed, such as a dose, interval or cutoff, in an ideal learner response.
+21. End with a section headed **For me to check**: a numbered list of at most 15 short questions I can answer with yes, no or a choice, each naming its section. Cover every fact, value or guideline you are less than sure of; every source you named, saying whether you read it or are recalling it; every sensitivity or specificity you gave; every line you wrote from general knowledge rather than from my case; and every OPTION A and OPTION B. Group related items into one question; do not ask me to approve the format, the counts or the reasoning goals.
 
 SECTIONS
 
@@ -253,7 +255,7 @@ SECTIONS
 **Setting and time of day:**
 
 **2. Reasoning goals**
-**Goals:** (one or more of: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; Management reasoning)
+**Goals:** (one or more of: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; Management reasoning; Basic science reasoning; Contingency planning)
 
 **3. The clinical source**
 **Document:** (the case document every fact comes from; &quot;this chat&quot; if none)
@@ -261,31 +263,42 @@ SECTIONS
 **4. How the case opens**
 **Opening:** (two to four spoken sentences the attending says before the first question)
 
-**5. What the student should reason through** (three or four steps, in order)
+**5. What the student should reason through** (three or four steps, in order, ending with management)
 Step 1
 **This piece tells:** (optional: the facts the attending gives before this question)
 **Question:**
 **Ideal learner response:**
 (Step 2, Step 3, Step 4 the same way)
 
-**6. Hypotheticals** (two or three)
-Hypothetical 1
+**6. Back to the physiology** (one question, from this patient&#x27;s findings)
+**Question:**
+**Ideal learner response:**
+
+**7. Hypotheticals**
+Hypothetical 1 (getting worse, always)
 **What changes:**
 **Ideal learner response:**
-(Hypothetical 2, Hypothetical 3 the same way)
+Hypothetical 2 (one change, optional)
+**What changes:**
+**Ideal learner response:**
 
-**7. Take-home points** (three)
+**8. Push further** (one sign, maneuver or test)
+**Sign, maneuver or test:**
+**Question:**
+**Ideal learner response:**
+
+**9. Take-home points** (three; one tells the diagnosis apart from its nearest neighbor)
 Point 1: 
 Point 2: 
 Point 3: 
 
-**8. Unsafe plans**
+**10. Unsafe plans**
 1. **Plan:** ... **Reason:** ...
 
-**9. Anticipated questions** (three or four questions students will ask)
+**11. Anticipated questions** (three or four questions students will ask)
 1. **Question:** ... **Answer:** ... (include the how and why that the case&#x27;s findings invite, and the next test or treatment a student will name)
 
-**10. Not quizzed**
+**12. Not quizzed**
 **Never asked for:** (doses, cutoffs, scores and the like)
 
 **For me to check**
@@ -302,7 +315,7 @@ Point 3:
 <p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
-<div class="self alt"><div><p><b>Prefer to fill in the form yourself?</b> Download the form: the same ten sections as the prompt. Type into it, save it, and send it with the AI draft form, choosing <b>Case vignette</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_Case_Vignette_Form.pdf" download>Fillable form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
+<div class="self alt"><div><p><b>Prefer to fill in the form yourself?</b> Download the form: the same twelve sections as the prompt. Type into it, save it, and send it with the AI draft form, choosing <b>Case vignette</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_Case_Vignette_Form.pdf" download>Fillable form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
 </section>
 
 <div class="idea"><p><b>Just an idea?</b> <span class="note">Send a few lines about the case or activity you want, and we will follow up.</span></p><a class="btn ghost" href="https://tar-cook-eee.notion.site/7ae20d16e0864fe0bbcb2b8d74a58538" target="_blank" rel="noopener">Send an idea</a></div>
