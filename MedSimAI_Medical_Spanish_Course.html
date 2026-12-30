@@ -3,52 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medical Spanish — Complete History Course</title>
+<title>Medical Spanish: Complete History Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
-    --blue:#2563A8; --blue-lt:#EEF4FC; --blue-md:#CAEDFB;
-    --green:#2D7A4F; --green-lt:#EEF8F2; --green-md:#D9F2D0;
-    --gray-50:#F8F9FA; --gray-100:#F0F2F5; --gray-200:#E2E6EA;
-    --gray-400:#9BA3AF; --gray-600:#4B5563; --gray-800:#1F2937;
-    --peach:#FAE2D5; --lavender:#F2CEED; --teal:#0D9488; --teal-lt:#CCFBF1;
-    --rust:#B3472D; --amber:#B4780A;
+    --blue:#2d4dab; --blue-dk:#243f90; --blue-lt:#eaf3ff; --blue-md:#c9d6f0; --navy:#0c1b3a;
+    --gray-50:#f4f5f8; --gray-100:#F0F2F5; --gray-200:#e2e6ed;
+    --gray-400:#9BA3AF; --gray-600:#5b6370; --gray-800:#101317;
     --nav-w:260px;
-    --font: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font: "Inter",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+    --serif: "Newsreader",Georgia,"Times New Roman",serif;
   }
   html { scroll-behavior:smooth; }
   body { font-family:var(--font); font-size:15px; line-height:1.65; color:var(--gray-800); background:#fff; display:flex; }
 
   /* Nav */
   nav { position:fixed; top:0; left:0; width:var(--nav-w); height:100vh; overflow-y:auto; background:var(--gray-50); border-right:1px solid var(--gray-200); padding:26px 0 40px; display:flex; flex-direction:column; }
-  .nav-logo { font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--gray-400); padding:0 20px 16px; border-bottom:1px solid var(--gray-200); margin-bottom:12px; }
+  .nav-logo { font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--gray-600); padding:0 20px 16px; border-bottom:1px solid var(--gray-200); margin-bottom:12px; }
   nav a { display:block; padding:5px 20px; font-size:13.5px; color:var(--gray-600); text-decoration:none; border-left:3px solid transparent; line-height:1.4; transition:color .15s,border-color .15s,background .15s; }
   nav a:hover { color:var(--blue); background:var(--blue-lt); border-left-color:var(--blue); }
   nav a.section-head { font-weight:600; color:var(--gray-800); margin-top:10px; font-size:13px; }
-  nav a.sub { padding-left:34px; font-size:12.5px; color:var(--gray-400); }
+  nav a.sub { padding-left:34px; font-size:12.5px; color:var(--gray-600); }
   nav a.sub:hover { color:var(--blue); }
   main { margin-left:var(--nav-w); max-width:900px; padding:44px 56px 120px; }
 
   section { border-top:2px solid var(--gray-200); padding-top:40px; padding-bottom:20px; }
   section:first-of-type { border-top:none; padding-top:8px; }
-  #overview{border-top-color:var(--blue);} #sequence{border-top-color:var(--green);}
-  #prep{border-top-color:var(--teal);} #pretest{border-top-color:var(--amber);}
-  #mod-a{border-top-color:var(--blue);} #mod-b{border-top-color:#9B7FD4;}
-  #posttest{border-top-color:var(--amber);} #surveys{border-top-color:var(--green);} #presurvey{border-top-color:var(--green);}
+  #overview{border-top-color:var(--blue);} #sequence{border-top-color:var(--blue);}
+  #prep{border-top-color:var(--blue);} #pretest{border-top-color:var(--blue);}
+  #mod-a{border-top-color:var(--blue);} #mod-b{border-top-color:var(--blue);}
+  #posttest{border-top-color:var(--blue);} #surveys{border-top-color:var(--blue);} #presurvey{border-top-color:var(--blue);}
 
-  .section-label { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray-400); margin-bottom:6px; border-radius:3px; padding:2px 8px; background:var(--gray-100); }
-  #overview .section-label{background:var(--blue-md);color:var(--blue);}
-  #sequence .section-label{background:var(--green-md);color:var(--green);}
-  #prep .section-label{background:var(--teal-lt);color:var(--teal);}
-  #pretest .section-label,#posttest .section-label{background:#FCEBCB;color:var(--amber);}
-  #mod-a .section-label{background:var(--blue-md);color:var(--blue);}
-  #mod-b .section-label{background:#E8E0F7;color:#3d1f7a;}
-  #surveys .section-label{background:var(--green-md);color:var(--green);}
-  #presurvey .section-label{background:var(--green-md);color:var(--green);}
+  .section-label { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray-600); margin-bottom:6px; border-radius:3px; padding:2px 8px; background:var(--gray-100); }
+  #overview .section-label{background:var(--blue-lt);color:var(--blue);}
+  #sequence .section-label{background:var(--blue-lt);color:var(--blue);}
+  #prep .section-label{background:var(--blue-lt);color:var(--blue);}
+  #pretest .section-label,#posttest .section-label{background:var(--blue-lt);color:var(--blue);}
+  #mod-a .section-label{background:var(--blue-lt);color:var(--blue);}
+  #mod-b .section-label{background:var(--blue-lt);color:var(--blue);}
+  #surveys .section-label{background:var(--blue-lt);color:var(--blue);}
+  #presurvey .section-label{background:var(--blue-lt);color:var(--blue);}
 
-  h1 { font-size:26px; font-weight:700; color:var(--blue); margin-bottom:4px; line-height:1.25; }
-  h2 { font-size:17px; font-weight:600; color:var(--gray-800); margin-bottom:12px; line-height:1.3; }
-  h3 { font-size:17px; font-weight:600; color:var(--gray-800); margin:26px 0 8px; }
+  h1 { font-family:var(--serif); font-size:34px; font-weight:500; color:var(--navy); margin-bottom:4px; line-height:1.25; }
+  h2 { font-family:var(--serif); font-size:23px; font-weight:500; color:var(--navy); margin-bottom:12px; line-height:1.3; }
+  h3 { font-family:var(--serif); font-size:19px; font-weight:600; color:var(--navy); margin:26px 0 8px; }
   h4 { font-size:14px; font-weight:600; color:var(--gray-800); margin-bottom:6px; }
   p { margin-bottom:12px; }
   strong { font-weight:600; }
@@ -59,19 +59,19 @@
   .callout { border-radius:8px; padding:13px 16px; margin:16px 0; font-size:13.5px; line-height:1.6; }
   .callout strong.lbl { display:block; margin-bottom:4px; font-size:11px; text-transform:uppercase; letter-spacing:.05em; }
   .callout.blue{background:var(--blue-lt);border-left:3px solid var(--blue);} .callout.blue strong.lbl{color:var(--blue);}
-  .callout.green{background:var(--green-lt);border-left:3px solid var(--green);} .callout.green strong.lbl{color:var(--green);}
+  .callout.green{background:var(--blue-lt);border-left:3px solid var(--blue);} .callout.green strong.lbl{color:var(--blue);}
   .callout.gray{background:var(--gray-50);border-left:3px solid var(--gray-400);} .callout.gray strong.lbl{color:var(--gray-600);}
-  .callout.teal{background:var(--teal-lt);border-left:3px solid var(--teal);} .callout.teal strong.lbl{color:var(--teal);}
-  .callout.purple{background:#F5F2FB;border-left:3px solid #9B7FD4;} .callout.purple strong.lbl{color:#3d1f7a;}
-  .callout.mintdark{background:#0F766E;border-left:3px solid #0B5A54;color:#fff;} .callout.mintdark strong.lbl{color:#CCFBF1;} .callout.mintdark a{color:#fff;text-decoration:underline;font-weight:600;}
-  .callout.mintmed{background:#CCFBF1;border-left:4px solid var(--teal);} .callout.mintmed strong.lbl{color:#0B5A54;} .callout.mintmed a{color:#0B5A54;text-decoration:underline;font-weight:600;}
-  .callout.mintlite{background:#EAFDFB;border-left:3px solid var(--teal);} .callout.mintlite strong.lbl{color:var(--teal);}
+  .callout.teal{background:var(--blue-lt);border-left:3px solid var(--blue);} .callout.teal strong.lbl{color:var(--blue);}
+  .callout.purple{background:var(--blue-lt);border-left:3px solid var(--blue);} .callout.purple strong.lbl{color:var(--blue);}
+  .callout.mintdark{background:var(--navy);border-left:3px solid var(--blue-dk);color:#fff;} .callout.mintdark strong.lbl{color:var(--blue-lt);} .callout.mintdark a{color:#fff;text-decoration:underline;font-weight:600;}
+  .callout.mintmed{background:var(--blue-lt);border-left:4px solid var(--blue);} .callout.mintmed strong.lbl{color:var(--blue-dk);} .callout.mintmed a{color:var(--blue-dk);text-decoration:underline;font-weight:600;}
+  .callout.mintlite{background:var(--blue-lt);border-left:3px solid var(--blue);} .callout.mintlite strong.lbl{color:var(--blue);}
 
   ul.clean { list-style:none; margin:8px 0 12px; }
   ul.clean li { position:relative; padding-left:20px; margin-bottom:7px; font-size:13.5px; line-height:1.55; }
   ul.clean li::before { content:''; position:absolute; left:2px; top:8px; width:6px; height:6px; border-radius:50%; background:var(--blue-md); }
   ul.clean li strong { color:var(--gray-800); }
-  .sp { color:var(--teal); font-style:italic; }
+  .sp { color:var(--blue); font-style:italic; }
 
   .step-list { list-style:none; counter-reset:st; margin:14px 0; }
   .step-list li { counter-increment:st; display:flex; gap:14px; margin-bottom:12px; font-size:13.5px; align-items:flex-start; }
@@ -84,54 +84,54 @@
   .htl-step:first-child::before { display:none; }
   .htl-node { position:relative; z-index:1; width:26px; height:26px; border-radius:50%; margin:0 auto 6px; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; }
   .htl-name { font-size:11.5px; font-weight:600; color:var(--gray-800); line-height:1.25; }
-  .htl-task { font-size:10.5px; color:var(--gray-400); line-height:1.25; margin-top:2px; }
-  .htl-step.blue .htl-node{background:var(--blue-md);color:var(--blue);}
-  .htl-step.purple .htl-node{background:#E8E0F7;color:#3d1f7a;}
-  .htl-step.amber .htl-node{background:#FCEBCB;color:var(--amber);}
-  .htl-step.green .htl-node{background:var(--green-md);color:var(--green);}
+  .htl-task { font-size:10.5px; color:var(--gray-600); line-height:1.25; margin-top:2px; }
+  .htl-step.blue .htl-node{background:var(--blue);color:#fff;}
+  .htl-step.purple .htl-node{background:var(--navy);color:#fff;}
+  .htl-step.amber .htl-node{background:var(--blue-lt);color:var(--blue);}
+  .htl-step.green .htl-node{background:var(--blue-lt);color:var(--blue);}
   .htl-step.gray .htl-node{background:var(--gray-200);color:var(--gray-600);font-size:11px;}
   @media (max-width:520px){ .htl-step{flex-basis:33%;min-width:0;} }
 
   /* Encounter card */
   .enc { border:1px solid var(--gray-200); border-left:4px solid var(--blue); border-radius:10px; padding:16px 18px; margin:18px 0 8px; background:#fff; }
-  .enc.amber{border-left-color:var(--amber);} .enc.purple{border-left-color:#9B7FD4;} .enc.teal{border-left-color:var(--teal);}
+  .enc.amber{border-left-color:var(--blue);} .enc.purple{border-left-color:var(--blue);} .enc.teal{border-left-color:var(--blue);}
   .enc-top { display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px; margin-bottom:6px; }
   .enc-kicker { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--blue); }
-  .enc.amber .enc-kicker{color:var(--amber);} .enc.purple .enc-kicker{color:#6b3fa0;} .enc.teal .enc-kicker{color:var(--teal);}
+  .enc.amber .enc-kicker{color:var(--blue);} .enc.purple .enc-kicker{color:var(--blue);} .enc.teal .enc-kicker{color:var(--blue);}
   .enc h4 { font-size:15.5px; margin-bottom:2px; }
   .enc .meta { font-size:12.5px; color:var(--gray-600); margin-bottom:10px; }
   .enc .meta b { color:var(--gray-800); font-weight:600; }
   .enc .instr { font-size:13.5px; margin-bottom:12px; }
   .btn-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:2px; }
   .btn { display:inline-block; background:var(--blue); color:#fff; text-decoration:none; font-size:13px; font-weight:600; padding:7px 15px; border-radius:6px; transition:background .15s; }
-  .btn:hover { background:#1d4f88; }
-  .btn.amber{background:var(--amber);} .btn.amber:hover{background:#8f5f08;}
-  .btn.purple{background:#7c5cc4;} .btn.purple:hover{background:#674ba6;}
-  .btn.teal{background:var(--teal);} .btn.teal:hover{background:#0b7a70;}
+  .btn:hover { background:var(--blue-dk); }
+  .btn.amber{background:var(--blue);} .btn.amber:hover{background:var(--blue-dk);}
+  .btn.purple{background:var(--blue);} .btn.purple:hover{background:var(--blue-dk);}
+  .btn.teal{background:var(--blue);} .btn.teal:hover{background:var(--blue-dk);}
   .btn.ghost { background:#fff; color:var(--blue); border:1px solid var(--blue-md); }
   .btn.ghost:hover { background:var(--blue-lt); }
-  .agent-id { display:block; font-size:11px; color:var(--gray-400); margin-top:10px; }
-  .agent-id code { font-size:10.5px; color:var(--gray-400); }
+  .agent-id { display:block; font-size:11px; color:var(--gray-600); margin-top:10px; }
+  .agent-id code { font-size:10.5px; color:var(--gray-600); }
   .feedback { font-size:12.5px; color:var(--gray-600); margin-top:10px; padding-top:10px; border-top:1px solid var(--gray-100); }
   .feedback b { color:var(--gray-800); }
   code.kbd { background:var(--gray-100); border-radius:4px; padding:1px 6px; font-size:12.5px; color:var(--gray-800); }
 
   details { border:1px solid var(--gray-200); border-radius:8px; margin:14px 0; overflow:hidden; }
   summary { padding:11px 16px; font-size:13.5px; font-weight:600; cursor:pointer; background:var(--gray-50); list-style:none; display:flex; align-items:center; gap:8px; user-select:none; }
-  summary::before { content:'▶'; font-size:10px; color:var(--gray-400); transition:transform .2s; flex-shrink:0; }
+  summary::before { content:'▶'; font-size:10px; color:var(--gray-600); transition:transform .2s; flex-shrink:0; }
   details[open] summary::before { transform:rotate(90deg); }
   details > .body { padding:6px 16px 16px; }
-  details.aqua { border-color:var(--teal); }
-  details.aqua summary { background:var(--teal-lt); color:var(--teal); }
-  details.aqua summary::before { color:var(--teal); }
+  details.aqua { border-color:var(--blue); }
+  details.aqua summary { background:var(--blue-lt); color:var(--blue); }
+  details.aqua summary::before { color:var(--blue); }
   .chk h5 { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--blue); margin:12px 0 4px; font-weight:700; }
   .chk ul { list-style:none; margin-bottom:4px; }
   .chk li { font-size:13px; padding-left:16px; position:relative; margin-bottom:3px; line-height:1.5; }
-  .chk li::before { content:'–'; position:absolute; left:2px; color:var(--gray-400); }
+  .chk li::before { content:'–'; position:absolute; left:2px; color:var(--gray-600); }
 
   .mod-head { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
   .track-badge { font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; padding:2px 8px; border-radius:3px; }
-  .track-a{background:var(--blue-md);color:#1a4a7a;} .track-b{background:#E8E0F7;color:#3d1f7a;}
+  .track-a{background:var(--blue);color:#fff;} .track-b{background:var(--navy);color:#fff;}
 
   @media (max-width:860px){
     nav{display:none;}
@@ -165,7 +165,7 @@
 <main>
 
 <div style="margin-bottom:20px;">
-  <div style="font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin-bottom:6px;">MedSimAI — Medical Spanish</div>
+  <div style="font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);margin-bottom:6px;">MedSimAI · Medical Spanish</div>
   <h1>Taking a Complete History in Spanish</h1>
 </div>
 
@@ -174,14 +174,14 @@
   <div class="section-label">Overview</div>
   <div class="callout mintmed">
     <strong class="lbl">Quick reference</strong>
-    <a href="Medical_Spanish_History_Quick_Reference.pdf" target="_blank" rel="noopener">Medical Spanish history quick reference (PDF, 2 pages)</a> — key questions to master and signposting phrases for each section of the interview. Download it and keep it handy as you work through the cases.
+    <a href="Medical_Spanish_History_Quick_Reference.pdf" target="_blank" rel="noopener">Medical Spanish history quick reference (PDF, 2 pages)</a>: key questions to master and signposting phrases for each section of the interview. Download it and keep it handy as you work through the cases.
   </div>
   <p>This course provides practice taking a complete medical history in Spanish. The focus is on communicating clearly, building rapport, and gathering an organized history.</p>
   <p>The course uses <a href="https://www.medsimai.com" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:underline;">MedSimAI</a>, an online platform with AI-simulated patients and teaching preceptors. You can interview a virtual patient by voice or text and receive structured feedback afterward. Encounters can be repeated as needed and completed at your own pace.</p>
 
   <div class="callout mintlite">
     <strong class="lbl">A note before you begin</strong>
-    You are not expected to understand every word. Many learners begin this course after months or even years without speaking Spanish, so feeling nervous is completely normal. The goal is not perfection—it's building the confidence to communicate with patients who prefer to speak in Spanish. Even during encounters in English, there are times when we don't fully understand a patient and simply ask them to repeat themselves or clarify what they mean. The same approach applies in Spanish. Focus on understanding the overall meaning, asking for clarification when needed, and responding as best you can rather than translating every sentence. The AI patient encounters can be repeated as many times as you'd like, giving you a safe space to make mistakes, learn from feedback, and build confidence before using Spanish in the clinical setting.
+    You are not expected to understand every word. Many learners begin this course after months or even years without speaking Spanish, so feeling nervous is completely normal. The goal is not perfection; it's building the confidence to communicate with patients who prefer to speak in Spanish. Even during encounters in English, there are times when we don't fully understand a patient and simply ask them to repeat themselves or clarify what they mean. The same approach applies in Spanish. Focus on understanding the overall meaning, asking for clarification when needed, and responding as best you can rather than translating every sentence. The AI patient encounters can be repeated as many times as you'd like, giving you a safe space to make mistakes, learn from feedback, and build confidence before using Spanish in the clinical setting.
   </div>
 
   <h3 style="margin-top:26px;">Course learning objectives</h3>
@@ -228,7 +228,7 @@
       <ol style="font-size:13.5px;margin:0;padding-left:20px;line-height:1.6;">
         <li>Go to <a class="inline" href="https://www.medsimai.com" target="_blank" rel="noopener">www.medsimai.com</a> and log in with your WCM SSO / CWID.</li>
         <li>Under <strong>Courses</strong>, you'll see <strong>Medical Spanish</strong>; this contains all of your cases. Follow this guide to work through them in sequence.</li>
-        <li>All cases work in voice or text mode. For these cases, we suggest using <em>voice</em> for the interview and <em>text</em> for the feedback: speak with the patient in Spanish, and when you finish the task, say <code class="kbd">I'm ready for feedback</code> in English — the encounter switches to your AI teaching preceptor, Dr. Vega.</li>
+        <li>All cases work in voice or text mode. For these cases, we suggest using <em>voice</em> for the interview and <em>text</em> for the feedback: speak with the patient in Spanish, and when you finish the task, say <code class="kbd">I'm ready for feedback</code> in English, and the encounter switches to your AI teaching preceptor, Dr. Vega.</li>
         <li>After each case, you'll see a transcript of your encounter, including what you said and your preceptor's feedback. To review it later, click <strong>Case History</strong> in the left side panel, then the <strong>Completed</strong> button.</li>
       </ol>
     </div>
@@ -246,11 +246,11 @@
     Some students in this course have not yet taken a complete medical history. This site includes a brief reminder of what to cover in each part of the history. The feedback also provides examples of how to ask key questions in both English and Spanish.
   </div>
   <ul class="clean">
-    <li>Chief concern &amp; HPI — why the patient came in, and the full story of the symptom.</li>
-    <li>Past medical &amp; surgical history — prior conditions and operations, with details.</li>
-    <li>Medications &amp; allergies — everything they take, and what they react to.</li>
-    <li>Family &amp; social history — family illnesses and the patient's life, habits, and safety.</li>
-    <li>Review of systems — a quick head-to-toe screen for symptoms you have not covered.</li>
+    <li>Chief concern &amp; HPI: why the patient came in, and the full story of the symptom.</li>
+    <li>Past medical &amp; surgical history: prior conditions and operations, with details.</li>
+    <li>Medications &amp; allergies: everything they take, and what they react to.</li>
+    <li>Family &amp; social history: family illnesses and the patient's life, habits, and safety.</li>
+    <li>Review of systems: a quick head-to-toe screen for symptoms you have not covered.</li>
   </ul>
   <details class="aqua">
     <summary>Full complete-history checklist</summary>
@@ -266,7 +266,7 @@
       <h5>Medications</h5>
       <ul><li>Prescription medications with dose and frequency; problems taking or accessing them</li><li>Over-the-counter medications; supplements, herbal, or home remedies</li></ul>
       <h5>Allergies</h5>
-      <ul><li>Any allergies, including food — and the specific reaction to each</li></ul>
+      <ul><li>Any allergies, including food, and the specific reaction to each</li></ul>
       <h5>Social, occupational &amp; sexual history</h5>
       <ul><li>Where born / where they live now; who they live with; social supports</li><li>Relationship/partner; safety at home (screen for violence); sexual history (asked sensitively)</li><li>Occupation; education / health literacy; tobacco, alcohol, recreational drugs; diet &amp; exercise</li></ul>
       <h5>Family history</h5>
@@ -277,12 +277,12 @@
   </details>
 
   <h3 id="prep-lcc">Language-concordant care</h3>
-  <p>When you and your patient can speak directly in their preferred language — language-concordant care — communication is better and outcomes improve. A few principles keep that care safe and respectful:</p>
+  <p>When you and your patient can speak directly in their preferred language (language-concordant care), communication is better and outcomes improve. A few principles keep that care safe and respectful:</p>
   <ul class="clean">
     <li>Know your level, honestly. Being able to chat is not the same as being able to communicate health concepts. Even strong self-raters should keep training and be formally assessed.</li>
     <li>You are the clinician, not the interpreter. If a task is beyond your Spanish, use a qualified medical interpreter rather than switching roles yourself.</li>
     <li>Communicate to be understood. Check the patient's understanding, avoid jargon, and offer a simpler synonym when a word doesn't land. If you use an English term, say so and give the Spanish equivalent.</li>
-    <li>Lead with respect and privacy. Use a warm greeting and the respectful <span class="sp">usted</span>, and open sensitive topics with a privacy statement — <span class="sp">"Estas preguntas son confidenciales y se las hago a todos mis pacientes."</span></li>
+    <li>Lead with respect and privacy. Use a warm greeting and the respectful <span class="sp">usted</span>, and open sensitive topics with a privacy statement: <span class="sp">"Estas preguntas son confidenciales y se las hago a todos mis pacientes."</span></li>
     <li>Stay curious, not assuming. Ask about home and herbal remedies openly; they are a normal and important part of many patients' care.</li>
   </ul>
   <div class="callout gray"><em>Adapted from the Center for Clinician Multilingualism's Language-Concordant Care Toolkit.</em></div>
@@ -298,14 +298,14 @@
 <!-- PRETEST -->
 <section id="pretest">
   <div class="section-label">Case 1 · Pretest</div>
-  <h2>Case 1 — Sean Morales</h2>
+  <h2>Case 1: Sean Morales</h2>
   <p>After completing the pre-course survey, obtain a full history from Sean Morales in Spanish. You can return to this encounter as many times as you'd like during the course for extra practice with parts of the history.</p>
 </section>
 
 <!-- CASE 2 PART A -->
 <section id="mod-a">
   <div class="section-label">Case 2 · Part A</div>
-  <h2>Case 2 — Marielena Gil · Part A</h2>
+  <h2>Case 2: Marielena Gil · Part A</h2>
   <p>You now meet Marielena Gil and stay with her for both parts of Case 2, so the history builds with one patient rather than starting over with someone new.</p>
 
   <div class="callout blue">
@@ -316,32 +316,32 @@
   <div id="m1"><div class="mod-head"><h3 style="margin-top:22px;">Chief concern &amp; history of present illness</h3><span class="track-badge track-a">Part A</span></div></div>
   <p style="font-size:13.5px;margin-bottom:4px;"><em>Greet the patient, build rapport, and elicit her chief concern and the full story of her present illness in Spanish.</em></p>
   <ul class="clean">
-    <li>Open the visit — greet her warmly, introduce yourself, and ask what brought her in. <span class="sp">"¿Qué la trae hoy?"</span></li>
-    <li>Characterize the symptom across all seven attributes — location, quality, severity, and timing. <span class="sp">"¿Dónde le duele?" · "¿Cómo es el dolor?" · "Del uno al diez, ¿qué tan fuerte es?" · "¿Cuándo empezó? ¿Es constante o va y viene?"</span></li>
+    <li>Open the visit: greet her warmly, introduce yourself, and ask what brought her in. <span class="sp">"¿Qué la trae hoy?"</span></li>
+    <li>Characterize the symptom across all seven attributes: location, quality, severity, and timing. <span class="sp">"¿Dónde le duele?" · "¿Cómo es el dolor?" · "Del uno al diez, ¿qué tan fuerte es?" · "¿Cuándo empezó? ¿Es constante o va y viene?"</span></li>
     <li>Cover setting, modifiers, and associated symptoms. <span class="sp">"¿Hay algo que lo mejora o lo empeora?" · "¿Ha notado otros síntomas?"</span></li>
   </ul>
 
   <div id="m2"><div class="mod-head"><h3>Past medical &amp; surgical history</h3><span class="track-badge track-a">Part A</span></div></div>
   <p style="font-size:13.5px;margin-bottom:4px;"><em>Move from her presenting concern into her background without a jolt.</em></p>
   <ul class="clean">
-    <li>Past medical &amp; psychiatric problems — for each, get when and how it was diagnosed, how it is treated, and any complications. <span class="sp">"¿Ha tenido alguna enfermedad? ¿Cómo se la diagnosticaron? ¿Cómo la han tratado?"</span></li>
-    <li>Surgical history — what, when, why, and any complications. <span class="sp">"¿Le han hecho alguna cirugía u operación? ¿Cuándo y por qué?"</span></li>
-    <li>OB/GYN history may come up here — age at first period and any pregnancy history. <span class="sp">"¿A qué edad tuvo su primera regla? ¿Ha estado embarazada?"</span></li>
+    <li>Past medical &amp; psychiatric problems: for each, get when and how it was diagnosed, how it is treated, and any complications. <span class="sp">"¿Ha tenido alguna enfermedad? ¿Cómo se la diagnosticaron? ¿Cómo la han tratado?"</span></li>
+    <li>Surgical history: what, when, why, and any complications. <span class="sp">"¿Le han hecho alguna cirugía u operación? ¿Cuándo y por qué?"</span></li>
+    <li>OB/GYN history may come up here: age at first period and any pregnancy history. <span class="sp">"¿A qué edad tuvo su primera regla? ¿Ha estado embarazada?"</span></li>
   </ul>
 
   <div id="m3"><div class="mod-head"><h3>Medications, allergies &amp; herbal remedies</h3><span class="track-badge track-a">Part A</span></div></div>
   <p style="font-size:13.5px;margin-bottom:4px;"><em>Cover what she takes and what she reacts to, including remedies she may not think of as medicine.</em></p>
   <ul class="clean">
-    <li>Medications — prescription and over-the-counter, with dose and frequency, plus any trouble taking or affording them. <span class="sp">"¿Toma algún medicamento, con o sin receta? ¿Qué dosis y con qué frecuencia?"</span></li>
-    <li>Supplements &amp; home remedies — vitamins, supplements, herbs, or <span class="sp">remedios caseros</span>. <span class="sp">"¿Usa vitaminas, suplementos o remedios caseros?"</span></li>
-    <li>Allergies — including food, and the specific reaction to each. <span class="sp">"¿Es alérgica a algún medicamento o comida? ¿Qué le pasa cuando lo toma?"</span></li>
+    <li>Medications: prescription and over-the-counter, with dose and frequency, plus any trouble taking or affording them. <span class="sp">"¿Toma algún medicamento, con o sin receta? ¿Qué dosis y con qué frecuencia?"</span></li>
+    <li>Supplements &amp; home remedies: vitamins, supplements, herbs, or <span class="sp">remedios caseros</span>. <span class="sp">"¿Usa vitaminas, suplementos o remedios caseros?"</span></li>
+    <li>Allergies: including food, and the specific reaction to each. <span class="sp">"¿Es alérgica a algún medicamento o comida? ¿Qué le pasa cuando lo toma?"</span></li>
   </ul>
 </section>
 
 <!-- CASE 2 PART B -->
 <section id="mod-b">
   <div class="section-label">Case 2 · Part B</div>
-  <h2>Case 2 — Marielena Gil · Part B</h2>
+  <h2>Case 2: Marielena Gil · Part B</h2>
   <p>Part B is the whole history in one sitting. Two sections are new ground, and the rest is what you practiced in Part A, now strung together without stopping.</p>
 
   <div class="callout purple">
@@ -352,17 +352,17 @@
   <div id="m4"><div class="mod-head"><h3 style="margin-top:22px;">Family &amp; social history</h3><span class="track-badge track-b">Part B</span></div></div>
   <p style="font-size:13.5px;margin-bottom:4px;"><em>New in Part B. The more personal parts of the history, including a sexual-health history introduced with a privacy statement.</em></p>
   <ul class="clean">
-    <li>Family history — health problems in parents, siblings, or children. <span class="sp">"¿Alguien en su familia tiene problemas de salud?"</span></li>
-    <li>Social history — living situation and supports, school and work, and habits like tobacco, alcohol, and drugs. <span class="sp">"¿Con quién vive? ¿A qué se dedica? ¿Fuma? ¿Toma alcohol?"</span></li>
-    <li>Safety &amp; sexual health, asked sensitively — open with a privacy statement, then screen for safety and sexual health. <span class="sp">"Estas preguntas son confidenciales… ¿Se siente segura en casa?"</span></li>
+    <li>Family history: health problems in parents, siblings, or children. <span class="sp">"¿Alguien en su familia tiene problemas de salud?"</span></li>
+    <li>Social history: living situation and supports, school and work, and habits like tobacco, alcohol, and drugs. <span class="sp">"¿Con quién vive? ¿A qué se dedica? ¿Fuma? ¿Toma alcohol?"</span></li>
+    <li>Safety &amp; sexual health, asked sensitively: open with a privacy statement, then screen for safety and sexual health. <span class="sp">"Estas preguntas son confidenciales… ¿Se siente segura en casa?"</span></li>
   </ul>
 
   <div id="m5"><div class="mod-head"><h3>Review of systems</h3><span class="track-badge track-b">Part B</span></div></div>
   <p style="font-size:13.5px;margin-bottom:4px;"><em>New in Part B. A head-to-toe screen of the systems you have not already covered.</em></p>
   <ul class="clean">
-    <li>Set it up — explain what the ROS is before you start, a quick set of screening questions. <span class="sp">"Le voy a hacer unas preguntas rápidas sobre diferentes partes del cuerpo."</span></li>
+    <li>Set it up: explain what the ROS is before you start, a quick set of screening questions. <span class="sp">"Le voy a hacer unas preguntas rápidas sobre diferentes partes del cuerpo."</span></li>
     <li>Move in an organized order and screen at least two items per system: general, skin, neuro/psych, HEENT, endocrine, cardiovascular, pulmonary, GI, GU, musculoskeletal, hematologic.</li>
-    <li>Keep her oriented — because the ROS is high-volume, avoid jargon, don't rush, and check in as you go.</li>
+    <li>Keep her oriented: because the ROS is high-volume, avoid jargon, don't rush, and check in as you go.</li>
   </ul>
 
   <div class="callout gray">
@@ -374,7 +374,7 @@
 <!-- POSTTEST -->
 <section id="posttest">
   <div class="section-label">Case 3 · Posttest</div>
-  <h2>Case 3 — Melanie Jones</h2>
+  <h2>Case 3: Melanie Jones</h2>
   <p>Close the course with a full history in Spanish with a new patient, Melanie Jones. Your task is to conduct the complete history from greeting through the review of systems, closing professionally. Then complete the post-course survey.</p>
   <div class="btn-row" style="margin-top:12px;"><a class="btn teal" href="https://weillcornell.az1.qualtrics.com/jfe/form/SV_dnExil1Bq3ojaZM" target="_blank" rel="noopener">Post-course survey</a></div>
 </section>

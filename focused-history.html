@@ -4,22 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Pediatric Focused History Across Chief Concerns</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
---blue-700:#1d4f85;--blue-600:#2563A8;--blue-lt:#EEF4FC;--blue-md:#CAEDFB;
---teal-900:#134E4A;--teal-lt:#CCFBF1;--teal-md:#99F6E4;
---purple-dk:#3d1f7a;--purple-lt:#E8E0F7;--purple-md:#C5B3E8;
---steel-dk:#2A4A64;--steel-lt:#E3EDF5;--steel-md:#9DC4D8;
---rust:#B3472D;--peach:#FAE2D5;
---gray-50:#F8F9FA;--gray-100:#F0F2F5;--gray-200:#E2E6EA;--gray-400:#9BA3AF;--gray-600:#4B5563;--gray-800:#1F2937;
---font:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+--blue-700:#243f90;--blue-600:#2d4dab;--blue-lt:#eaf3ff;--blue-md:#c9d6f0;
+
+
+
+--rust:#9f3d26;--peach:#FAE2D5;
+--gray-50:#f4f5f8;--gray-100:#F0F2F5;--gray-200:#e2e6ed;--gray-400:#9BA3AF;--gray-600:#5b6370;--gray-800:#101317;
+--navy:#0c1b3a;
+--font:"Inter",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+--serif:"Newsreader",Georgia,"Times New Roman",serif;
 }
 html{scroll-behavior:smooth}
 body{font-family:var(--font);font-size:15px;line-height:1.65;color:var(--gray-800);background:#fff}
 .wrap{max-width:960px;margin:0 auto;padding:40px 32px 96px}
-.kicker{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-600);background:var(--blue-md);padding:3px 9px;border-radius:3px;margin-bottom:10px}
-h1{font-size:26px;font-weight:800;line-height:1.15;margin-bottom:8px}
+.kicker{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-600);background:var(--blue-lt);padding:3px 9px;border-radius:3px;margin-bottom:10px}
+h1{font-family:var(--serif);font-size:34px;font-weight:500;color:var(--navy);line-height:1.15;margin-bottom:8px}
 .lede{font-size:15px;line-height:1.6;color:var(--gray-600);max-width:820px;text-wrap:pretty}
 .lede strong{color:var(--gray-800);font-weight:600}
 header{border-bottom:1px solid var(--gray-200);padding-bottom:20px;margin-bottom:22px}
@@ -33,22 +37,22 @@ header{border-bottom:1px solid var(--gray-200);padding-bottom:20px;margin-bottom
 .chips{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0}
 .chip{font-size:13px;font-weight:600;padding:5px 12px;border-radius:6px;cursor:pointer;font-family:inherit;
  border:1px solid var(--blue-md);background:var(--blue-lt);color:var(--blue-700)}
-.chip.on{background:var(--blue-700);border-color:var(--blue-700);color:#fff}
+.chip.on{background:var(--blue-600);border-color:var(--blue-600);color:#fff}
 .chip.draft{border-style:dashed}
 .draftbadge{font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);background:var(--peach);padding:2px 7px;border-radius:3px;white-space:nowrap}
 .draftnote{margin-top:10px;border-left:3px solid var(--rust);background:#FDF1EC;padding:9px 13px;font-size:12.5px;line-height:1.5;color:var(--gray-600);border-radius:0 4px 4px 0;text-wrap:pretty}
 .chip:focus-visible{outline:2px solid var(--blue-600);outline-offset:2px}
 .panel-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:26px 0 4px}
-.panel-head h2{font-size:20px;font-weight:700;line-height:1.25}
+.panel-head h2{font-family:var(--serif);font-size:25px;font-weight:500;color:var(--navy);line-height:1.25}
 .panel-sub{font-size:13px;color:var(--gray-600)}
-.panel-n{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-400)}
+.panel-n{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-600)}
 .cat{margin-top:22px;border-top:1px solid var(--gray-200);padding-top:14px}
 .cat-head{display:flex;align-items:center;gap:9px}
 .cat-name{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--fg);background:var(--md);padding:2px 8px;border-radius:3px}
-.cat-n{font-size:11px;color:var(--gray-400);font-variant-numeric:tabular-nums}
+.cat-n{font-size:11px;color:var(--gray-600);font-variant-numeric:tabular-nums}
 .cat-blurb{font-size:12.5px;line-height:1.5;color:var(--gray-600);margin:6px 0 10px;max-width:760px;text-wrap:pretty}
 .col-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 16px;padding:0 12px 4px 17px;
- font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-400)}
+ font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-600)}
 .col-head span:last-child{padding-left:16px}
 ul.qs{list-style:none}
 ul.qs li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 16px;align-items:start;
@@ -133,7 +137,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Did the headache start very suddenly like a thunderclap?</span><span class="why">Thunderclap onset is subarachnoid haemorrhage or AVM rupture until excluded.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">4</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -144,7 +148,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Is the child on any medications?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -154,7 +158,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Any known allergies or recent new foods?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -194,7 +198,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">In a child with sickle cell disease, is there chest pain with fever or a rising oxygen need?</span><span class="why">Acute chest syndrome. An increasing oxygen requirement is the sign that it is worsening.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">4</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -205,7 +209,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Is there a history of anxiety or panic?</span><span class="why">Supports panic, but does not exclude anything above it.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">2</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -214,7 +218,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Any recent immobility, surgery, a central line, or oestrogen-containing contraception?</span><span class="why">The pulmonary embolism risk factors, alongside prior clot, lupus and obesity.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">2</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -251,7 +255,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Has the child stopped drinking, and when did they last pass urine?</span><span class="why">Dehydration is what turns this into an admission, and it is worst in herpes gingivostomatitis.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">1</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -259,7 +263,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Has the child had a sore throat like this before, or recurrent tonsillitis?</span><span class="why">Recurrent episodes raise peritonsillar abscess in an adolescent and change the threshold for referral.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -269,7 +273,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Has the child been around anyone with mouth sores or hand, foot and mouth disease?</span><span class="why">Coxsackie and herpes gingivostomatitis both spread by close contact among young children.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">2</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -288,7 +292,7 @@ footer strong{color:var(--gray-800)}
 <ul class="qs">
 <li><span class="q">When did the vomiting start?</span><span class="why">Acute is infectious, metabolic, toxic or surgical. Chronic is gastrointestinal. Cyclic is usually migraine, arrhythmia or UPJ obstruction.</span></li>
 <li><span class="q">Is it forceful or projectile?</span><span class="why">Projectile non-bilious vomiting at 2 to 8 weeks is pyloric stenosis.</span></li>
-<li><span class="q">What does the vomit look like—bilious, bloody, undigested food?</span><span class="why">Bilious emesis in a neonate is a surgical emergency until proven otherwise. Malrotation with midgut volvulus.</span></li>
+<li><span class="q">What does the vomit look like: bilious, bloody, undigested food?</span><span class="why">Bilious emesis in a neonate is a surgical emergency until proven otherwise. Malrotation with midgut volvulus.</span></li>
 <li class="bare"><span class="q">How often is the vomiting happening?</span></li>
 <li class="bare"><span class="q">Is the child keeping anything down?</span></li>
 <li><span class="q">Is the child still hungry after vomiting, or refusing feeds?</span><span class="why">The hungry vomiter is pyloric stenosis; poor feeding suggests a metabolic or intracranial cause.</span></li>
@@ -316,7 +320,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Is fecal material present in the emesis?</span><span class="why">Uncommon, and suggests distal obstruction: Hirschsprung disease, peritonitis, or a gastrocolic fistula.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">4</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -327,7 +331,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Is the child previously healthy or has chronic conditions?</span><span class="why">Known type 1 diabetes makes DKA the first thing to exclude.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -337,7 +341,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Any missed medications (e.g., insulin)?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -378,7 +382,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Does the patient appear systemically ill?</span><span class="why">Raises sepsis, and with oliguria, haemolytic uraemic syndrome.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">5</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -390,7 +394,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Is there a significant family history?</span><span class="why">Inflammatory bowel disease runs in families. Celiac disease and cystic fibrosis have traditionally been linked to Northern European ancestry.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">5</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -402,7 +406,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Are there any pets? Any exposure to animals?</span><span class="why">Reptiles carry Salmonella. Farm animals and petting zoos have caused E. coli O157:H7 outbreaks.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">4</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -437,7 +441,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Is there any history of hemoptysis?</span><span class="why">Widens this to fungal disease, autoimmune and granulomatous disorders, cystic fibrosis, congenital heart disease and tuberculosis.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">2</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -446,7 +450,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">How is the patient&#x27;s growth?</span><span class="why">Failure to thrive with steatorrhoea and recurrent pneumonia is cystic fibrosis.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">1</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -478,7 +482,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Are there any mouth sores or mucus membrane involvement?</span><span class="why">Oral vesicles accompany many viral infections, but oral bullae with a targetoid rash raise Stevens-Johnson syndrome.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">1</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -502,7 +506,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Do symptoms vary with the time of day?</span><span class="why">Worse in the morning and easing through the day is the rheumatologic gelling pattern. Progressive through the day suggests weakness; tumour pain is constant.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">1</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -510,7 +514,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Is there a history of trauma?</span><span class="why">The commonest cause. Ask whether the mechanism fits the child&#x27;s developmental age, because that is how abuse is separated from accident.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">1</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -553,7 +557,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Has the child developed any symptoms?</span><span class="why">Vomiting and diarrhoea mean losses; cardiac or pulmonary disease means increased demand. Often more revealing than laboratory tests.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">2</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -587,7 +591,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Any yellowing of eyes or skin?</span><span class="why">Jaundice moves this to hepatitis, and encephalopathy makes it urgent.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -597,7 +601,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Does your child have a history of kidney or urinary issues?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -607,7 +611,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Has your child been unusually active, or had a fall or injury?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -643,7 +647,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Are the movements inconsistent with known neurologic patterns?</span><span class="why">Inconsistency and improvement with distraction suggest a functional disorder, a diagnosis to make carefully rather than by exclusion.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -653,7 +657,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Any recent infections or fevers?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">2</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -662,7 +666,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Is the child exposed to stress or anxiety?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -705,7 +709,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Shunt malfunction signs (vomiting, headache, irritability)?</span><span class="why">In a child with a shunt this triad is malfunction until neurosurgery says otherwise.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">4</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -716,7 +720,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Use of antiepileptic or endocrine medications?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">4</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -727,7 +731,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Any known sick contacts?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -763,7 +767,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Are they withdrawing from friends, school, or family activities?</span><span class="why">Withdrawal is the behavioural marker that tracks with severity.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--steel-dk);--md:var(--steel-md);--lt:var(--steel-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Past medical history</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What this child already carries that changes the differential.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -773,7 +777,7 @@ footer strong{color:var(--gray-800)}
 <li><span class="q">Any medical conditions that could affect mood (e.g., thyroid, anemia)?</span><span class="why">Hypothyroidism and anaemia mimic depression and are checkable.</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--teal-900);--md:var(--teal-md);--lt:var(--teal-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Exposure and risk</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">What they have been around, eaten, travelled to, or been given.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
@@ -783,7 +787,7 @@ footer strong{color:var(--gray-800)}
 <li class="bare"><span class="q">Any recent changes in school, home, or peer relationships?</span></li>
 </ul>
 </div>
-<div class="cat" style="--fg:var(--purple-dk);--md:var(--purple-md);--lt:var(--purple-lt)">
+<div class="cat" style="--fg:var(--blue-600);--md:var(--blue-md);--lt:var(--blue-lt)">
 <div class="cat-head"><span class="cat-name">Social context</span><span class="cat-n">3</span></div>
 <p class="cat-blurb">Home, school, sleep, supervision, and what the family can actually do.</p>
 <div class="col-head"><span>Ask</span><span>Why it matters</span></div>
