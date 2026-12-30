@@ -131,6 +131,13 @@
     .acronym-row { flex-direction:column; }
     .types-grid { grid-template-columns:1fr !important; }
   }
+  /* Phone: one column, no sideways scrolling (carried over from the Skills Lab copy) */
+  @media (max-width:860px) {
+    body { display:block; }
+    main { max-width:100%; min-width:0; }
+    main [style*="grid-template-columns:1fr 1fr"] { grid-template-columns:minmax(0,1fr) !important; }
+    .rubric-table { display:block; overflow-x:auto; }
+  }
 </style>
 </head>
 <body>
