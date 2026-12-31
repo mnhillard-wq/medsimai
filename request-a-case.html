@@ -60,32 +60,48 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 <p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note or talks through the patient with an AI attending. The prompt asks which you want and gathers everything either one needs.</p>
 
 <div class="step"><div class="num">1</div><div class="sb">
-<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
+<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. It first asks you a few key questions, each with a suggested answer: reply &ldquo;yes to all&rdquo; or change what you like. Then it writes the draft. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
-<pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Write a complete case draft under the headings below. I will check every line before it is used.
+<pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Work with me in three steps: ask me the key questions, write a complete case draft under the headings below, then go through your check questions with me. I will check every line before it is used.
 
-My patient idea: [two to five sentences: who the patient is, the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (write a note for review, discuss with an attending, give a full presentation, or nothing beyond the encounter), and what you want the student to learn].
+My patient idea: [two to five sentences: who the patient is (with race, ethnicity or family background if you have one in mind), the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (write a note for review, discuss with an attending, give a full presentation, or nothing beyond the encounter), and what you want the student to learn].
+
+HOW WE WILL WORK
+
+Step 1. Ask first. Before you draft, ask me the key questions my idea leaves open, in one numbered list of at most eight, then stop and wait for my answers. Skip anything my idea already answers. Give a suggested answer with each, so I can reply "yes to all" or change only some. Ask about these, in this order:
+a. The intended diagnosis, and the can't-miss alternative.
+b. What students usually miss with this patient, and what they should have to ask for.
+c. The course, the learner level, the kind of history, and any case students already do on the same problem. Ask about these; do not guess what my course has.
+d. The patient's age, race, ethnicity, religion and look. Say why you are asking: so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype.
+e. Whether the patient tried any treatment before coming.
+f. Whether students see the exam and results, when, and what they do with them.
+g. What students do after the interview, and what is scored.
+If I reply "draft now", use your suggested answers.
+
+Step 2. Draft. Once I answer, write the whole draft by the rules below. Do not ask anything more until it is finished.
+
+Step 3. Check together. After the draft, offer to go through "For me to check" with me. If I say yes, ask one question at a time: name the heading, show the line in question, give your suggested answer, and wait for mine. If I say "keep the rest", use your suggestions for all that remain. When we finish, list what changed, then write the complete final draft with my answers in it and without the "For me to check" list. That is the version I will send in.
 
 RULES
 
 What to write
-1. Draft now. Do not ask me questions first. Keep every fact, value and timeline in my idea exactly as given. Where my idea leaves something open, make the ordinary clinical choice and list it under &quot;For me to check&quot;. Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B.
+1. Keep every fact, value and timeline in my idea and my answers exactly as given. Where they leave something open, make the ordinary clinical choice and list it under "For me to check". Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B, and use OPTION A through the rest of the draft.
 2. Describe what is true and when the patient would say it, in plain clinical language. Say which facts the patient keeps back until asked, and name the question that brings each one out. No dialogue, scripts or quoted lines; you may list the lay words the patient uses.
-3. Fill every background heading in full, even where it has nothing to do with the problem, and keep it ordinary and realistic; choose an ordinary value rather than write that it is not available. Give an age or year for every condition, surgery, life event, pregnancy and screen. For a child under 12, write &quot;Not applicable&quot; under Sexual history, Gynecologic and obstetric history and Confidential HEEADSSS history.
-4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Do not add a medicine or treatment already taken for this problem, or an exposure or place that changes what the student finds, unless my idea gives it; where one would help, offer it as OPTION A and OPTION B. A healthy patient can have no past conditions or medicines. Do not make race or ethnicity a clue to the diagnosis.
+3. Fill every background heading in full, even where it has nothing to do with the problem, and keep it ordinary and realistic; choose an ordinary value rather than write that it is not available. Give an age or year for every condition, surgery, life event, pregnancy and screen. For a child under 12, write "Not applicable" under Sexual history, Gynecologic and obstetric history and Confidential HEEADSSS history.
+4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Do not add a medicine or treatment already taken for this problem, or an exposure or place that changes what the student finds, unless my idea gives it; where one would help, offer it as OPTION A and OPTION B. A healthy patient can have no past conditions or medicines. Do not make race, ethnicity or religion a clue to the diagnosis. If my idea does not give the patient's background, suggest one that suits the setting, and check that it does not tie a stereotype to the diagnosis, substance use, sexual history, money, schooling or missed treatment.
 5. Give exact values with units, and the reference range where a value is abnormal or the plan depends on it. Give every drug with its dose, route and frequency; for a child, the weight-based dose and its maximum.
 6. Give times as ages or as time before the visit (two days ago, at age 34), not calendar dates. For the date of birth, state the visit date you assumed and a birth date that matches the age.
-7. Name the clinical practice guidelines, reviews or key studies that the portrayal and the plan follow: at most three, each with its organization, year and PubMed ID (PMID). Give a PMID, DOI or link only if you can point to the actual source; never make up a citation. Do not include any real patient information.
+7. Name the clinical practice guidelines, reviews or key studies that the portrayal and the plan follow: at most three, each with its organization, year and PubMed ID (PMID). Give a PMID, DOI or link only if you can point to the actual source, and otherwise write "PMID to be added"; never make up a citation. Do not include any real patient information.
 
 How to lay it out
 8. Use my headings in order and answer every one. Print each heading without the guidance in parentheses that follows it, and write only the answer under it.
 9. Make it quick to skim: short lines, a numbered list wherever a heading asks for several items, and no tables. Only the history of present illness and the portrayal sketch run as short paragraphs. Where a heading says choose, give the choice alone.
-10. Always answer Reasoning and teaching. Where a whole section does not apply, such as Children and adolescents for an adult, keep its heading and write &quot;Not applicable&quot; once, without its subheadings. Where a single heading does not apply, write &quot;Not applicable&quot; under it.
-11. Write the whole draft in this chat, not as a file or a link, with no introduction and no closing summary. If you run out of room, stop at the end of a heading and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
+10. Always answer Reasoning and teaching. Where a whole section does not apply, such as Children and adolescents for an adult, keep its heading and write "Not applicable" once, without its subheadings. Where a single heading does not apply, write "Not applicable" under it.
+11. Write the whole draft in this chat, not as a file or a link, with no introduction and no closing summary; the only thing after it is your one-line offer to go through the check questions. If you run out of room, stop at the end of a heading and write "Continued"; I will reply "continue".
 
 Before you finish
 12. Reread the draft and fix anything that disagrees: every fact against my idea; ages, years and the timeline; medications against conditions and allergies; vital signs, exam and results against the story and the intended diagnosis; what the patient keeps back against what the opening and the unprompted cue give away (neither may give a fact my idea says the student must ask for).
-13. End with &quot;For me to check&quot;: a numbered list of at most 15 short questions I can answer with yes, no or a choice, each naming its heading. Choose the ones that most change the case: doses, values, thresholds and guideline statements you are less than sure of; each source you named, saying whether you read it or are recalling it; each OPTION A and OPTION B; and choices that change what the student must find, reason through or do. Group related items into one question; do not ask about ordinary background details.
+13. End the draft with "For me to check": a numbered list of at most 15 short questions I can answer with yes, no or a choice, each naming its heading. Choose the ones that most change the case: doses, values, thresholds and guideline statements you are less than sure of; each source you named, saying whether you read it or are recalling it; each OPTION A and OPTION B; and choices that change what the student must find, reason through or do. Group related items into one question; do not ask about ordinary background details, with one exception. Unless I already confirmed it in step 1, include one question asking me to confirm the patient's race, ethnicity and religion: give your reason for the choice, and say that it is asked so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype.
 
 HEADINGS
 
@@ -95,17 +111,18 @@ HEADINGS
 ### Post-encounter tasks (Choose all that apply: Write a patient note for review; Discuss with an attending (no full presentation); Give a full presentation to an attending; None beyond the patient encounter.)
 
 ## Case details
-### Course or clerkship
+### Course or clerkship (With the week or session, and any case students already do on the same problem, if my idea gives them.)
 ### Case title (Leave the diagnosis out if learners should find it.)
 ### Setting (Clinic, emergency department, inpatient ward, nursery, or other.)
 ### Intended diagnosis
-### Differential diagnosis (Ranked. Mark the can&#x27;t-miss diagnosis.)
+### Differential diagnosis (Ranked. Mark the can't-miss diagnosis.)
 
 ## Learners and objectives
 (These shape the case, how it is scored, and the feedback the student gets.)
 ### Learner level (Choose all that apply: Preclinical; Clerkship; Sub-I prep; Residency prep; Other.)
 ### Deliberate practice targets (Choose all that apply: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; Management reasoning; Complete history taking (fluency asking the standard questions); Communication skills; Oral presentation (structure).)
 ### Why I chose it and what I hope students take away (What students get wrong or find hard with this patient, and what they should take away. The most useful answer in the draft.)
+### Scoring (What should be scored: the history questions asked, communication, the note, the plan. Name any checklist or rubric the course already uses, if my idea gives one.)
 
 ## Patient identity and portrayal
 (Suggest names. Every name is checked later against the cases already built.)
@@ -113,33 +130,35 @@ HEADINGS
 ### Preferred name (Often a nickname not on the chart. Given only when the student asks.)
 ### Age and date of birth
 ### Gender identity and pronouns (Choose one: Male, Female, Nonbinary, Prefers not to say. Then pronouns.)
+### Race, ethnicity, religion and family background (From my answer. How the patient would describe themselves, in a few plain words, and any beliefs that matter to their care. Where a parent answers, cover the parent too. Then one line on why this background was chosen. The patient mentions it only if asked, and it never explains the illness.)
+### Appearance for the avatar (Build, hair, clothing and expression, matching the age and background above. Where a parent answers, describe the parent too. Leave out anything that gives away a finding, such as looking flushed.)
 ### Occupation or school
 ### Language and health literacy
-### Portrayal sketch (Four or five lines: life context, personality, how they act when uncomfortable or embarrassed, and how they talk.)
+### Portrayal sketch (Four or five lines: life context, personality, how they act when uncomfortable or embarrassed, how they respond to kindness or praise, and how they talk. Describe what comes through in their words, since the student may not see them.)
 ### Communication needs (For example hearing loss, limited English, autism, anxiety, or none.)
 
 ## Presenting complaint
 ### Opening statement (What the patient says first when asked what brings them in. Up to three short points, the problem only. Leave out how long it has lasted, how they feel about it, and anything the student should have to ask for.)
-### History of present illness (In time order, from baseline to now: how it started, what they were doing, how it has changed, and where it stands now, with times.)
-### Location, quality and severity, in the patient&#x27;s words (Where it is, what it feels like, and how bad, as the patient would describe it.)
+### History of present illness (In time order, from baseline to now: how it started, what they were doing, how it has changed, and where it stands now, with times. For each change, say where they were and what they were doing.)
+### Location, quality and severity, in the patient's words (Where it is, what it feels like, and how bad, as the patient would describe it.)
 ### Modifying factors
 ### Prior episodes
 ### Associated symptoms (Each symptom the patient has besides the main one, and the question that brings it out. Numbered.)
 ### Pertinent negatives (Symptoms the patient denies that matter for the differential.)
-### Treatments tried (Each treatment, with the dose, when, and whether it helped.)
+### Treatments tried (Each treatment, with the dose, when, and whether it helped. Then the common things they have not tried, such as heat, ice or someone else's medicine.)
 ### Reason for presenting now (What happened that made them come today.)
 ### Functional impact
-### Patient&#x27;s ideas and concerns (Their own idea or worry, where it comes from, and what it takes for them to say it. Usually comes out only when asked.)
-### Patient&#x27;s expectations
-### Family&#x27;s explanatory model
+### Patient's ideas and concerns (Their own idea or worry, where it comes from, and what it takes for them to say it. Usually comes out only when asked.)
+### Patient's expectations
+### Family's explanatory model
 ### Unprompted cue (One small thing the patient mentions without being asked, alongside an ordinary answer, that a good student follows up. Exactly one.)
 ### Secondary concern (An ordinary, lower-priority item raised only if the student asks what else the patient wanted to cover today. Never a second red flag.)
 ### Exposures (Sick contacts, food, travel, animals, injury, new medicines.)
 
 ## Past history
-### Past medical history (Each condition with the age at diagnosis, how it was found, treatment, how well controlled, and who manages it. Most adults have two or three; at least one unrelated to today. Numbered.)
+### Past medical history (Each condition with the age at diagnosis, how it was found, treatment, how well controlled, and who manages it. For a long-term condition, include home monitoring, complications and hospital stays. Most adults have two or three; at least one unrelated to today. Numbered.)
 ### Surgeries and hospitalizations (Each with the age or year, the reason, and the outcome.)
-### Medications (Each with dose, how often, what it is for in the patient&#x27;s words, time of day, last dose, when started, and who gets it. Or none.)
+### Medications (Each with dose, how often, what it is for in the patient's words, time of day, last dose, when started, and who gets it. Or none.)
 ### Over-the-counter and supplements
 ### Allergies and reactions
 ### Family history (Parents and siblings with ages and health. Then, for each, a condition or none: heart disease young or sudden death; high blood pressure or cholesterol; diabetes; cancer (type and age); stroke or clots; asthma or allergies; seizures; genetic conditions; learning problems; mental health; alcohol or drugs.)
@@ -147,7 +166,7 @@ HEADINGS
 ## Social history
 ### Living situation (Housing, and who lives there with names and ages.)
 ### Functional status and support
-### Substance use (For each: what, how much, how often, how long, and last use. Never a blanket &quot;no&quot; when the truth is &quot;rarely.&quot;)
+### Substance use (For each: what, how much, how often, how long, and last use. Never a blanket "no" when the truth is "rarely.")
 ### Diet
 ### Exercise
 ### Social determinants of health
@@ -156,7 +175,7 @@ HEADINGS
 ### Mood, sleep and safety screen
 ### Sexual history (Teens and adults. Partners, practices, protection, past STIs and testing, and pregnancy plans. Say what it takes for the patient to answer.)
 ### Gynecologic and obstetric history (Teens and adults, if it applies. Last menstrual period, first period, cycles, pregnancies with year and outcome, contraception, menopause.)
-### Screening and preventive care (Last check-up, and each screen that fits the patient&#x27;s age and risk with year and result. Anything overdue, and whether the patient knows.)
+### Screening and preventive care (Last check-up, and each screen that fits the patient's age and risk with year and result. Anything overdue, and whether the patient knows.)
 ### Immunizations (Overall status; flu; COVID; tetanus; others for age; anything declined, and reactions.)
 
 ## Children and adolescents
@@ -172,37 +191,37 @@ HEADINGS
 (What the chart shows and what the student finds on examination.)
 ### Vital signs (With weight if it matters. For an inpatient, also the range over the past 24 hours.)
 ### Intake and output (Inpatients: totals and urine output over the past 24 hours.)
-### Physical exam (By system, as found, with pertinent normals.)
-### Data provided for interpretation (Choose one: Yes; No.)
+### Physical exam (First say whether the student sees it or it is for teaching only. Then by system, as found, with pertinent normals.)
+### Data provided for interpretation (Labs, imaging, reports or other results beyond the vital signs and exam. Choose one: Yes; No. If No, write "Not applicable" under the next three headings.)
 ### Timing of data release (Choose one: Before seeing the patient; After the patient encounter; Only if requested or ordered.)
+### What students do with the results (One to three short questions to answer when they see the results, or "Use them in the note only".)
 ### Results and data available to the learner (Labs, imaging, medications, and consult and other notes. Exact values with units. Values and reports only: no scores, criteria or what the results mean.)
 ### Pending results and unknowns (Results still pending, outcomes, anything that has not happened. Never revealed or invented.)
 
 ## Reasoning and teaching
 (Answer for every case. The note rubric and any attending are built from these.)
-### Expert reasoning (Five lettered parts: a. Summary statement; b. Leading diagnosis and ranked differential, with the can&#x27;t-miss marked; c. The history, exam and test findings that decide it; d. Supporting and refuting findings; e. Plan by problem and why, with the critical actions a learner must not miss marked.)
+### Expert reasoning (Five lettered parts: a. Summary statement; b. Leading diagnosis and ranked differential, with the can't-miss marked; c. The history, exam and test findings that decide it; d. Supporting and refuting findings; e. Plan by problem and why, with the critical actions a learner must not miss marked.)
 ### Common errors and unsafe plans (The usual wrong or half answers, and plans the attending stops right away, each with why. Numbered.)
 ### Acceptable alternatives (Answers that differ from the ideal but are defensible. Numbered.)
 ### Stretch questions (Two to four what-ifs or harder questions for a student doing well, each with the answer. Numbered.)
 ### Take-home points (Two or three, each: when you see this, think or do this, and why. Never about this patient.)
 
-## Patient&#x27;s knowledge and questions
+## Patient's knowledge and questions
 ### Details the patient defers to others
-### Patient&#x27;s questions
+### Patient's questions
 
 ## References and materials
-### Case materials I gave you (Anything I pasted or attached with my idea, and which parts you kept exactly. Otherwise &quot;None given&quot;.)
+### Case materials I gave you (Anything I pasted or attached with my idea, and which parts you kept exactly. Otherwise "None given".)
 ### Clinical practice guidelines (At most three guidelines or reviews the case follows, and any an attending should teach from, each with organization, year and PMID. Numbered.)
 ### Anything else
 
-## For me to check
-</pre></div>
+## For me to check</pre></div>
 </div></div>
 <div class="step"><div class="num">2</div><div class="sb">
-<p><b>Copy the output to a Word document</b> that you can edit and save.</p>
+<p><b>Go through the check questions with it.</b> When the draft is done, say yes and it asks them one at a time. Say &ldquo;keep the rest&rdquo; whenever you want to stop. It then writes the final draft.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Check the draft.</b> Read every line, answer the "For me to check" questions at the end, and fix anything that is wrong. We build from what you send.</p>
+<p><b>Copy the final draft to a Word document, and check it.</b> Read every line and fix anything that is wrong. If a &ldquo;For me to check&rdquo; list is still at the end, answer it. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">4</div><div class="sb">
 <p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>AI-Patient Case</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
