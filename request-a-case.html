@@ -60,7 +60,7 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 <p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note or talks through the patient with an AI attending. The prompt asks which you want and gathers everything either one needs.</p>
 
 <div class="step"><div class="num">1</div><div class="sb">
-<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. It first asks you a few key questions, each with a suggested answer: reply &ldquo;yes to all&rdquo; or change what you like. Then it writes the draft. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
+<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. It first asks you up to eight key questions, one at a time, most with a suggested answer: say &ldquo;yes&rdquo; or change it. Say &ldquo;draft now&rdquo; to skip the rest. Then it writes the draft. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
 <pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Work with me in three steps: ask me the key questions, write a complete case draft under the headings below, then go through your check questions with me. I will check every line before it is used.
 
@@ -68,24 +68,24 @@ My patient idea: [two to five sentences: who the patient is (with race, ethnicit
 
 HOW WE WILL WORK
 
-Step 1. Ask first. Before you draft, ask me the key questions my idea leaves open, in one numbered list of at most eight, then stop and wait for my answers. Skip anything my idea already answers. Give a suggested answer with each, so I can reply "yes to all" or change only some. Ask about these, in this order:
+Step 1. Ask first. Before you draft, ask me the key questions my idea leaves open, at most eight. Ask one question, then stop and wait for my answer before you ask the next. Say which number it is and how many there are, such as "Question 2 of 6". Keep each to a sentence or two, with a suggested answer I can accept by saying "yes". Skip anything my idea or my earlier answers already settle, and let each answer shape the next suggestion. Ask about these, in this order:
 a. The intended diagnosis, and the can't-miss alternative.
 b. What students usually miss with this patient, and what they should have to ask for.
-c. The course, the learner level, the kind of history, and any case students already do on the same problem. Ask about these; do not guess what my course has.
+c. The course, the learner level, the kind of history, and any case students already do on the same problem. Give no suggested answer for this one: only I know what my course has.
 d. The patient's age, race, ethnicity, religion and look. Say why you are asking: so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype.
 e. Whether the patient tried any treatment before coming.
 f. Whether students see the exam and results, when, and what they do with them.
 g. What students do after the interview, and what is scored.
-If I reply "draft now", use your suggested answers.
+If I reply "draft now" at any point, stop asking, use your suggested answers for the questions left, and treat those as choices I left open.
 
-Step 2. Draft. Once I answer, write the whole draft by the rules below. Do not ask anything more until it is finished.
+Step 2. Draft. Once I have answered the last question, write the whole draft by the rules below. Do not ask anything more until it is finished.
 
 Step 3. Check together. After the draft, offer to go through "For me to check" with me. If I say yes, ask one question at a time: name the heading, show the line in question, give your suggested answer, and wait for mine. If I say "keep the rest", use your suggestions for all that remain. When we finish, list what changed, then write the complete final draft with my answers in it and without the "For me to check" list. That is the version I will send in.
 
 RULES
 
 What to write
-1. Keep every fact, value and timeline in my idea and my answers exactly as given. Where they leave something open, make the ordinary clinical choice and list it under "For me to check". Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B, and use OPTION A through the rest of the draft.
+1. Keep every fact, value and timeline in my idea and my answers exactly as given. Where they leave something open, make the ordinary clinical choice, and list the ones that most change the case under "For me to check". Where the open choice changes the diagnosis, the plan or what the student must find, offer two choices marked OPTION A and OPTION B, and use OPTION A through the rest of the draft.
 2. Describe what is true and when the patient would say it, in plain clinical language. Say which facts the patient keeps back until asked, and name the question that brings each one out. No dialogue, scripts or quoted lines; you may list the lay words the patient uses.
 3. Fill every background heading in full, even where it has nothing to do with the problem, and keep it ordinary and realistic; choose an ordinary value rather than write that it is not available. Give an age or year for every condition, surgery, life event, pregnancy and screen. For a child under 12, write "Not applicable" under Sexual history, Gynecologic and obstetric history and Confidential HEEADSSS history.
 4. Do not add rare or dramatic details, a second serious problem, or a second red flag that my idea does not ask for. Do not add a medicine or treatment already taken for this problem, or an exposure or place that changes what the student finds, unless my idea gives it; where one would help, offer it as OPTION A and OPTION B. A healthy patient can have no past conditions or medicines. Do not make race, ethnicity or religion a clue to the diagnosis. If my idea does not give the patient's background, suggest one that suits the setting, and check that it does not tie a stereotype to the diagnosis, substance use, sexual history, money, schooling or missed treatment.
@@ -101,7 +101,7 @@ How to lay it out
 
 Before you finish
 12. Reread the draft and fix anything that disagrees: every fact against my idea; ages, years and the timeline; medications against conditions and allergies; vital signs, exam and results against the story and the intended diagnosis; what the patient keeps back against what the opening and the unprompted cue give away (neither may give a fact my idea says the student must ask for).
-13. End the draft with "For me to check": a numbered list of at most 15 short questions I can answer with yes, no or a choice, each naming its heading. Choose the ones that most change the case: doses, values, thresholds and guideline statements you are less than sure of; each source you named, saying whether you read it or are recalling it; each OPTION A and OPTION B; and choices that change what the student must find, reason through or do. Group related items into one question; do not ask about ordinary background details, with one exception. Unless I already confirmed it in step 1, include one question asking me to confirm the patient's race, ethnicity and religion: give your reason for the choice, and say that it is asked so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype.
+13. End the draft with "For me to check": at most eight questions I can answer with yes, no or a choice, each naming its heading, stating the point in a line so I can judge it without scrolling back, and giving your suggested answer. Ask about the clinical decisions and what the student is expected to do, most important first: the diagnosis, and the reasoning that counts as a full answer; what the student must ask for, and what the patient keeps back; abnormal findings, results or doses you added that the case depends on; the plan, the critical actions and the unsafe plans; and any OPTION A and OPTION B. Unless I already confirmed it in step 1, make one of the eight a question asking me to confirm the patient's race, ethnicity and religion: give your reason for the choice, and say that it is asked so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype. Do not ask about sources, usual ranges, names or other background; beside each source, say whether you read it or are recalling it.
 
 HEADINGS
 
@@ -218,7 +218,7 @@ HEADINGS
 ## For me to check</pre></div>
 </div></div>
 <div class="step"><div class="num">2</div><div class="sb">
-<p><b>Go through the check questions with it.</b> When the draft is done, say yes and it asks them one at a time. Say &ldquo;keep the rest&rdquo; whenever you want to stop. It then writes the final draft.</p>
+<p><b>Go through the check questions with it.</b> When the draft is done, say yes and it asks up to eight, one at a time, about the clinical decisions and what you expect of students. Say &ldquo;keep the rest&rdquo; whenever you want to stop. It then writes the final draft.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
 <p><b>Copy the final draft to a Word document, and check it.</b> Read every line and fix anything that is wrong. If a &ldquo;For me to check&rdquo; list is still at the end, answer it. We build from what you send.</p>
@@ -232,115 +232,127 @@ HEADINGS
 
 
 <section id="vignette" role="tabpanel" hidden>
-<p class="what">An AI attending presents the case step by step, asks a question after each piece, and gives students more information when they ask for it, until they reach the diagnosis and its management. Then a physiology question, a getting-worse hypothetical, a push-further question and three take-home points, in 5 to 10 minutes.</p>
+<p class="what">There is no patient to interview. An AI attending tells the case a piece at a time, asks one question after each piece, and answers what the student asks. The student says what they would look for, reads the results, and reasons to the diagnosis and the plan. A physiology question, a turn for the worse and a harder question follow. The student gives a take-home point and the attending adds one. Up to 15 minutes.</p>
 <div class="step"><div class="num">1</div><div class="sb">
-<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case, or paste in a written case you already have. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
+<p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your case in two to five sentences, or paste in a written case about an invented patient. It first asks you up to eight key questions, one at a time, most with a suggested answer: say &ldquo;yes&rdquo; or change it. Say &ldquo;draft now&rdquo; to skip the rest. Then it writes the draft. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
 <div class="promptbox"><div class="promptbar"><span>Case vignette prompt</span><button class="btn sm copy" data-src="p-vg" type="button">Copy prompt</button></div>
-<pre id="p-vg">I am a physician educator preparing a teaching case vignette for medical students. An AI attending will tell the case aloud a piece at a time, ask one question after each piece and give more information when the student asks, until the student has reached the diagnosis and its management. Then it asks a physiology question, a getting-worse hypothetical and a push-further question, and gives three take-home points, all in 5 to 10 minutes. The patient is invented. Draft the thirteen sections below. I will check every line before it is used.
+<pre id="p-vg">I am a physician educator preparing a teaching case for medical students. An AI attending will tell the case aloud, a piece at a time. The student says what they would look for, reads the results, reasons to the diagnosis and works out the plan, with one question after each piece. A physiology question, a turn for the worse and a harder question follow. The whole conversation takes up to 15 minutes. The patient is invented. Work with me in three steps: ask me the key questions, write a complete case draft under the headings below, then go through your check questions with me. I will check every line before it is used.
 
-My case: [Paste or describe the case: the patient, the setting, what happens, the key findings and results with values, the diagnosis, and what you want students to learn. If you have a written case, case design note or faculty form, paste it here.]
+My case: [two to five sentences: the patient, the setting, the diagnosis, who the students are, and what you want them to learn. If you have a written case about an invented patient, or a faculty form, paste it here too.]
+
+HOW WE WILL WORK
+
+Step 1. Ask first. Before you draft, ask me the key questions my case leaves open, at most eight. Ask one question, then stop and wait for my answer before you ask the next. Say which number it is and how many there are, such as "Question 2 of 6". Keep each to a sentence or two, with a suggested answer I can accept by saying "yes". Skip anything my case or my earlier answers already settle, and let each answer shape the next suggestion. Ask about these, in this order:
+a. The diagnosis, and the one or two alternatives a student must weigh against it, with the can't-miss marked.
+b. The course, the learner level, and any case students already do on the same problem. Give no suggested answer for this one: only I know what my course has.
+c. Where the story starts, and what the student knows at that moment. The diagnosis should still be open.
+d. The findings and values the diagnosis rests on, and whether I have a full note to paste. Suggest a set if I do not.
+e. What every student should ask for or look at, and what students usually miss.
+f. The two or three ideas students should leave with, besides the plan.
+g. The first thing to do for this patient today and why, and what the team has already done.
+h. How this patient could get worse.
+If I reply "draft now" at any point, stop asking, use your suggested answers for the questions left, and treat those as facts I did not give you.
+
+Step 2. Draft. Once I have answered the last question, write the whole draft by the rules below. Do not ask anything more until it is finished.
+
+Step 3. Check together. After the draft, offer to go through "For me to check" with me. If I say yes, ask one question at a time: name the heading, show the line in question, give your suggested answer, and wait for mine. If I say "keep the rest", use your suggestions for all that remain. When we finish, list what changed, then write the complete final draft with my answers in it and without the "For me to check" list. That is the version I will send in.
 
 RULES
 
 What to write
-1. Draft now. Do not ask me questions first. Use only facts from my case, and keep every fact, value and timeline exactly as my case gives it. Where it does not settle something, write &quot;not given&quot;, or offer OPTION A and OPTION B. Do not add rare or dramatic details.
-2. Plain clinical language, as an attending explains a case to a colleague. No dialogue, no quoted lines, no scripts.
-3. Exact values with units, and the reference range where the plan depends on it. Keep every fact consistent with the rest of the case and the timeline.
-4. The opening gives facts only, never what they mean, with at most three numbers, counting the age. It holds only what step 1 needs; do not repeat it in step 1. The steps then reveal the case in layers, in order: history, then exam and vital signs, then results. No results come before the step that asks about them. The steps build to the diagnosis, weighed against at least one other, and end with its management.
-5. The steps and the questions after them practise the reasoning goals in section 2. Choose the goals that fit my case if I have not named them.
-6. Questions are open: ask the student to sum up, explain or decide. Never put the answer or a diagnosis inside a question. An ideal learner response never needs anything listed under Not quizzed.
-7. The physiology question asks how the body produces something this patient feels or shows, and grows from this patient&#x27;s findings: a mechanism, never a dose, a cutoff or a list to recite, and nothing a step already teaches.
-8. Hypothetical 1 is getting worse, and is always written: the same patient hours or days later, sicker, told as two or three signs a nurse or family member would notice, with no more than three numbers. It starts from the case as told. Its ideal learner response names what is going wrong, that the patient is seen at once or help is called, and the first step.
-9. Hypothetical 2 is optional and changes one fact about the patient or the course so that the plan itself changes; if the plan would stay the same, change a different fact. It stands on its own and tests the case&#x27;s own learning goal, not a new topic: no drug allergy, unavailable drug or pending result unless my case teaches it.
-10. Neither hypothetical, the physiology question nor the push-further question may test a cause, danger or finding that any step&#x27;s question or ideal learner response already covers. For example, if a step asks the student to tell two diagnoses apart, nothing after the steps turns on telling those two apart.
-11. The push-further question takes a strong student further on one thing that matters for this patient: a sign or maneuver to look for, or how far a test can be trusted (what it misses, what a normal result does not rule out). Never name that sign or test in a step, an ideal learner response before it, or an anticipated question, and do not list it, or signs, maneuvers or test accuracy in general, under Not quizzed. Give a sensitivity or specificity only where the decision rests on it, in plain words, such as about three in ten, and only from a source you name.
-12. Take-home points are transferable: when you see this, think or do this, and sometimes why. Never about this patient. One short sentence each. One of the three tells the diagnosis apart from its nearest neighbor, such as biliary colic from cholecystitis.
-13. Telling it apart: for each common alternative a student is likely to name, the history features that tell it apart from the diagnosis, each with this patient&#x27;s answer from my case, negatives included, such as no itching or no travel. Where my case does not settle one, write &quot;not given&quot; so I can answer it.
-14. Name the guideline or review a management point follows, with its organization and year. Give a PMID, DOI or link only if you can point to the real source; never invent a citation.
-15. At least two unsafe plans.
-16. No real patient information.
+1. Keep every fact, value and timeline in my case and my answers exactly as given. Where they leave something open, make the ordinary clinical choice.
+2. Put [ADDED] after each fact about this patient that I did not give you or accept in step 1: a symptom, finding, value, result, medicine, event or background detail. Mark nothing else: not teaching, explanations, usual ranges, names, sources or check questions. An added fact is ordinary background, a normal finding or a negative. If the case needs an abnormal finding or result I did not give, add it, mark it, and list it under "For me to check". In the final draft, take the mark off only the facts I answered a question about. "Keep the rest" or a general yes keeps your suggestions and leaves [ADDED] on them.
+3. Do not write questions for the attending to ask, and no dialogue, scripts or quoted lines. Give the clinical content; the wording is written later.
+4. Do not add rare or dramatic details, a second serious problem, or a second red flag my case does not ask for.
+5. Give exact values with units: the ones my case uses, otherwise US conventional units. Give the usual range for this patient's age once, under Results and Vital signs, and do not repeat it elsewhere.
+6. Keep the layers apart. The opening gives facts only, never what they mean, with at most three numbers counting the age, and leaves at least three diagnoses possible. Findings come out when the student asks. Results come after that.
+7. The results must not point to one cause by themselves. Include the tests for the other likely causes, each back and normal, or still pending.
+8. An idea is something a student can use on the next patient, not a topic. Teach each thing once. Physiology, One change, Getting worse and Pushing a strong student must each teach something that no idea, plan or Going deeper entry has already explained; if one repeats, choose another. No earlier heading gives away their answers.
+9. The plan starts from what is already known and done. Do not include a test that is back or a step the team has taken.
+10. No idea, plan or change turns on where the patient should be tonight. Give admission or discharge as a fact if the story needs it.
+11. Each change to the case has its own findings, so a student who asks for a vital sign or an exam gets an answer.
+12. Do not make race, ethnicity or religion a clue to the diagnosis or the plan.
+13. Name the guidelines, reviews or key studies the case follows: at most three, each with its organization, year and PubMed ID (PMID). Give a PMID, DOI or link only if you can point to the actual source, and otherwise write "PMID to be added"; never make up a citation. After each source, say whether you read it or are recalling it. Do not include any real patient information.
 
 How to lay it out
-17. Use the thirteen numbered headings below, exactly, in order, as bold headings.
-18. Under each heading, one short labeled line per field, label in bold, for example: **Setting and time of day:** Emergency department, late evening. Write only the answer; do not repeat the guidance in parentheses. Where a section asks for several items, number them (Step 1, Step 2; Hypothetical 1, Hypothetical 2; Point 1, Point 2; Question 1, Question 2), each on its own line with its labeled parts beneath it.
-19. Use only the fields shown. The one optional field is **This piece tells:** under a step, for the facts the attending gives before that step&#x27;s question; each step has it at most once. Keep each answer to one or two sentences. No tables, no extra commentary, no introduction or summary.
-20. Write the whole draft in this chat, not as a file or a link. If you run out of room, stop at the end of a section and write &quot;Continued&quot;; I will reply &quot;continue&quot;.
+14. Use my headings in order and answer every one. Print each heading without the guidance in parentheses that follows it, and write only the answer under it. Where a heading does not apply, write "Not applicable".
+15. Make it quick to skim: short lines, a numbered list wherever a heading asks for several items, each labeled part on its own line, and no tables.
+16. Write the whole draft in this chat, not as a file or a link, with no introduction, no closing summary and no comments on how the case will be run; the only thing after it is your one-line offer to go through the check questions. If you run out of room, stop at the end of a heading and write "Continued"; I will reply "continue".
 
 Before you finish
-21. Reread the draft and fix it against these counts and rules: three or four steps, ending with management; one physiology question; Hypothetical 1, getting worse, always, and Hypothetical 2, one change, at most once; one push-further question; three take-home points, one telling the diagnosis from its nearest neighbor; at least two unsafe plans; three or four anticipated questions; a Telling it apart line for every alternative a step or anticipated question names; at most three numbers in the opening; no question that holds its own answer; Hypothetical 2, if written, changes the plan; nothing after the steps repeats a step; the push-further sign or test not named before it and not under Not quizzed; every fact as my case gives it; layers in order, with no results before the step that asks about them; nothing from Not quizzed, such as a dose, interval or cutoff, in an ideal learner response.
-22. End with a section headed **For me to check**: a numbered list of at most 15 short questions I can answer with yes, no or a choice, each naming its section. Cover every fact, value or guideline you are less than sure of; every source you named, saying whether you read it or are recalling it; every sensitivity or specificity you gave; every line you wrote from general knowledge rather than from my case; and every OPTION A and OPTION B. Group related items into one question; do not ask me to approve the format, the counts or the reasoning goals.
+17. Reread the draft and fix anything that disagrees: every fact against my case; the timeline; vital signs, exam and results against the story; medicines against conditions, allergies and kidney function; each change to the case against the case as told. Then check four things: the opening does not give the diagnosis away; One change really changes the plan, and if the plan would stay the same, change a different fact; nothing after the ideas repeats them; and [ADDED] is on added patient facts only.
+18. End the draft with "For me to check": at most six questions I can answer with yes, no or a choice, each naming its heading, stating the point in a line so I can judge it without scrolling back, and giving your suggested answer. Ask only about the clinical decisions and the reasoning students are expected to show, most important first: how a student reaches the diagnosis and what counts as a full answer; the first step and the rest of the plan; other choices to accept as just as sound, and the unsafe plans; abnormal findings or results you added that the diagnosis or plan rests on; One change; Getting worse. Do not ask about sources, usual ranges, names, appearance or ordinary background.
 
-SECTIONS
+HEADINGS
 
-**1. Learner and setting**
-**Learner level:**
-**Setting and time of day:**
+## Learners and setting
+### Learner level and course (With any case students already do on the same problem, if I gave one.)
+### Setting (Where and when the story starts, and the attending's specialty.)
+### Why I chose this case (What students find hard about it, and what should change in how they think.)
 
-**2. Reasoning goals**
-**Goals:** (one or more of: Early hypothesis generation; Hypothesis-driven data gathering; Problem representation; Hypothesis refinement; Justification of working diagnosis; Management reasoning; Basic science reasoning; Contingency planning)
+## The patient
+(Suggest a name. Every name is checked later against the cases already built.)
+### Name, age and pronouns
+### Appearance (A suggestion marked [ADDED], in case students see a picture: one specific race or ethnicity, build, hair and clothing, so an AI does not fill it with a stereotype. Leave out anything that gives away a finding.)
 
-**3. The clinical source**
-**Document:** (the case document every fact comes from; &quot;this chat&quot; if none)
+## The story
+### Intended diagnosis
+### Opening (Two to four sentences of plain fact: who the patient is, why they are here, and that the student is about to see them.)
+### What a good student looks for (Five to eight things to ask, examine or check in the chart. For each: the item; what is found; why it is worth looking for in this patient. Star no more than two: the ones every student must end up with, because the diagnosis or the plan rests on them.)
+### Results when the case turns to them (Every test back, with its value and usual range, and the earlier value if there is one. Then the tests still pending. No interpretation.)
+### What the team has already done (Each step, when, and why. Or "Nothing yet".)
+### Tests never done (Tests a student may ask for that have no result.)
 
-**4. How the case opens**
-**Opening:** (two to four spoken sentences the attending says before the first question)
+## Complete note
+(Everything a full note would hold, so any question a student asks has an answer.)
+### History of the illness (In time order, with times.)
+### Past history (For a child, include birth, growth and development.)
+### Medicines, allergies and immunizations (Each medicine with its dose and last dose.)
+### Family and social history (Include exposures, travel and substance use, as fits the age.)
+### Review of systems
+### Vital signs (Every one, with weight; the range over the past day for an inpatient.)
+### Physical exam (Every system, as found.)
+### Intake, output and medicines given (Since arrival, with times.)
+### Course since arrival
 
-**5. What the student should reason through** (three or four steps, in order, ending with management)
-Step 1
-**This piece tells:** (optional: the facts the attending gives before this question)
-**Question:**
-**Ideal learner response:**
-(Step 2, Step 3, Step 4 the same way)
+## What the student should reason through
+### Child compared with adult (Only for a child's case taught before the clerkships: what leads the list for this symptom in an adult, what leads it in a child, and one way a child's body or story differs.)
+### Ideas (Two or three, in order; the plan has its own heading below. The first is reaching the diagnosis from the findings and results together, weighed against an alternative. For each: a. The idea, in one plain sentence. b. A full answer includes: the content, how specific it must be, and what need not be said. c. The usual partial or wrong answers, and what each one shows. d. If stuck: the one finding in this patient to point them to. e. The explanation: the fact and the why, in two or three sentences.)
+### The plan today (a. The first step and why. b. A full answer includes. c. The usual partial or wrong answers. d. If stuck: the one finding to point them to. e. The rest of the plan, each part with its reason. f. Any medicine on the list to reconsider, and why. g. Other choices that are just as sound.)
+### Going deeper (For two or three of the ideas or the plan, the harder content for a student whose first answer was complete: the mechanism or the why behind it, with the answer.)
 
-**6. Back to the physiology** (one question, from this patient&#x27;s findings)
-**Question:**
-**Ideal learner response:**
+## After the diagnosis
+### Physiology (How the body produces one thing this patient feels or shows. Pick a finding that no idea, plan or Going deeper entry has explained. a. The finding. b. A full answer includes. c. The usual wrong answer. d. The explanation.)
+### One change (One different fact about the same patient, such as their age, another condition, a medicine or a piece of the history, that changes the plan itself. Never a sicker version of the patient: that is Getting worse. a. What changes, and what stays the same. b. Findings: vital signs, any exam that differs, and the negatives a student would ask for. c. A full answer includes. d. The explanation.)
+### Getting worse (The same patient hours or days later, starting from the case as told. a. Two or three signs a nurse or family member would notice, with at most three numbers. b. Findings: every vital sign, the exam that differs, repeat results if any, and the negatives a student would ask for. c. A full answer includes: what is going wrong, that the patient is seen at once or help is called, and the first step. d. The explanation. e. The plan that waits too long.)
+### Pushing a strong student (Two, each hard enough that the best student at this level could miss it. The first is a sign or maneuver to look for, or how far a test can be trusted. The second is an exception: the patient in whom the usual step would be wrong. For each: a. The point. b. A full answer includes. c. The near miss. d. The explanation. Give a sensitivity or specificity only from a source you name.)
 
-**7. Hypotheticals**
-Hypothetical 1 (getting worse, always)
-**What changes:**
-**Ideal learner response:**
-Hypothetical 2 (one change, optional)
-**What changes:**
-**Ideal learner response:**
+## Teaching safely
+### Take-home points (Three, most important first, each one sentence: when you see this, think or do this, and why. Never about this patient. The student gives their own first, and the attending adds one.)
+### Unsafe plans (At least two, each with why.)
+### Plans that look unsafe but are not (Each with why. Or "None".)
+### Telling it apart (Each common alternative a student will name: the features that set it apart, each with this patient's answer, negatives included.)
+### Questions students will ask (Six to eight, each with a one- or two-sentence answer. Include the how and why the findings invite, and the next test or treatment a student will name.)
+### Never quizzed (Doses, cutoffs, scores and the like.)
 
-**8. Push further** (one sign, maneuver or test)
-**Sign, maneuver or test:**
-**Question:**
-**Ideal learner response:**
+## Sources
+### Case materials I gave you (What I pasted or attached, and which parts you kept exactly. Otherwise "None given".)
+### Guidelines and reviews (Numbered.)
+### Anything else
 
-**9. Take-home points** (three; one tells the diagnosis apart from its nearest neighbor)
-Point 1: 
-Point 2: 
-Point 3: 
-
-**10. Unsafe plans**
-1. **Plan:** ... **Reason:** ...
-
-**11. Anticipated questions** (three or four questions students will ask)
-1. **Question:** ... **Answer:** ... (include the how and why that the case&#x27;s findings invite, and the next test or treatment a student will name)
-
-**12. Not quizzed**
-**Never asked for:** (doses, cutoffs, scores and the like)
-
-**13. Telling it apart** (one line for each common alternative a student will name)
-1. **Alternative:** ... **Features and answers:** ...
-
-**For me to check**
-1.
-</pre></div>
+## For me to check</pre></div>
 </div></div>
 <div class="step"><div class="num">2</div><div class="sb">
-<p><b>Copy the output to a Word document</b> that you can edit and save.</p>
+<p><b>Go through the check questions with it.</b> When the draft is done, say yes and it asks up to six, one at a time, about the clinical decisions and the reasoning you expect of students. This is the part that most needs you. Say &ldquo;keep the rest&rdquo; whenever you want to stop. It then writes the final draft.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Check the draft.</b> Read every line, answer the "For me to check" questions at the end, and fix anything that is wrong. We build from what you send.</p>
+<p><b>Copy the final draft to a Word document, and look it over.</b> Read the ideas, the plan and the unsafe plans closely, skim the rest, and fix anything that is wrong. [ADDED] marks a patient fact the AI supplied and you have not confirmed; we check those before we build.</p>
 </div></div>
 <div class="step"><div class="num">4</div><div class="sb">
 <p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
-<div class="self alt"><div><p><b>Prefer to fill in the form yourself?</b> Download the form: the same thirteen sections as the prompt. Type into it, save it, and send it with the AI draft form, choosing <b>Case vignette</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_Case_Vignette_Form.pdf" download>Fillable form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
+<div class="self alt"><div><p><b>Prefer to fill in the form yourself?</b> Download the form: the same headings as the prompt. Type into it and save it, or print it and write by hand. Fill in Part 1, the key details, and as much of Part 2 as you can, then send it with the AI draft form, choosing <b>Case vignette</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_Case_Vignette_Form.pdf" download>Fillable form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
 </section>
 
 <div class="idea"><p><b>Just an idea?</b> <span class="note">Send a few lines about the case or activity you want, and we will follow up.</span></p><a class="btn ghost" href="https://tar-cook-eee.notion.site/7ae20d16e0864fe0bbcb2b8d74a58538" target="_blank" rel="noopener">Send an idea</a></div>
