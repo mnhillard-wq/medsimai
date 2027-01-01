@@ -57,14 +57,14 @@ pre{margin:0;padding:12px;max-height:240px;overflow:auto;white-space:pre-wrap;fo
 </div>
 
 <section id="patient" role="tabpanel">
-<p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note or talks through the patient with an AI attending. The prompt asks which you want and gathers everything either one needs.</p>
+<p class="what">The student collects the history and exam from an AI patient, and from the chart where you give one, then writes a note, or presents or talks through the patient with an AI preceptor. The prompt asks which you want and does only that part.</p>
 
 <div class="step"><div class="num">1</div><div class="sb">
 <p><b>Copy the prompt and paste it into the AI tool of your choice.</b> Replace the bracketed line with your patient idea in two to five sentences. It first asks you up to eight key questions, one at a time, most with a suggested answer: say &ldquo;yes&rdquo; or change it. Say &ldquo;draft now&rdquo; to skip the rest. Then it writes the draft. If your tool turns the paste into an attachment, also type &ldquo;Follow the attached instructions.&rdquo;</p>
 <div class="promptbox"><div class="promptbar"><span>Patient Builder prompt</span><button class="btn sm copy" data-src="p-pb" type="button">Copy prompt</button></div>
-<pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Work with me in three steps: ask me the key questions, write a complete case draft under the headings below, then go through your check questions with me. I will check every line before it is used.
+<pre id="p-pb">I am a physician educator writing an invented patient for a medical education simulation, in which a student interviews an AI standardized patient. Work with me in steps: ask me the key questions, write a complete case draft under the headings below, then go through your check questions with me. If I want an AI preceptor after the interview, do the preceptor part last; otherwise leave it out. I will check every line before it is used.
 
-My patient idea: [two to five sentences: who the patient is (with race, ethnicity or family background if you have one in mind), the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), what the student does after the interview (write a note for review, discuss with an attending, give a full presentation, or nothing beyond the encounter), and what you want the student to learn].
+My patient idea: [two to five sentences: who the patient is (with race, ethnicity or family background if you have one in mind), the setting, the problem and the intended diagnosis, which history the student takes (focused, complete, well-child or pre-rounding), and what you want the student to learn].
 
 HOW WE WILL WORK
 
@@ -72,15 +72,30 @@ Step 1. Ask first. Before you draft, ask me the key questions my idea leaves ope
 a. The intended diagnosis, and the can't-miss alternative.
 b. What students usually miss with this patient, and what they should have to ask for.
 c. The course, the learner level, the kind of history, and any case students already do on the same problem. Give no suggested answer for this one: only I know what my course has.
-d. The patient's age, race, ethnicity, religion and look. Say why you are asking: so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype.
-e. Whether the patient tried any treatment before coming.
-f. Whether students see the exam and results, when, and what they do with them.
-g. What students do after the interview, and what is scored.
-If I reply "draft now" at any point, stop asking, use your suggested answers for the questions left, and treat those as choices I left open.
+d. What the student does after the interview. Always ask this one, even if my idea says. Give no suggested answer. Give me these choices and say I can pick more than one: write a patient note; give a full presentation to an AI preceptor; talk through their reasoning with an AI preceptor, with no full presentation; nothing more.
+e. The patient's age, race, ethnicity, religion and look. Say why you are asking: so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype.
+f. Whether the patient tried any treatment before coming.
+g. Whether students see the exam and results, when, and what they do with them.
+h. What is scored, and any checklist or rubric the course already uses. If they write a note, what the note must show.
+If I reply "draft now" at any point, stop asking, use your suggested answers for the questions left, and treat those as choices I left open. If I say it before you have asked d, ask d first.
+
+My answer to d decides the rest. With no preceptor, stop after Step 3: skip Step 4, say nothing about a preceptor, and write "Not applicable" under Stretch questions. With a preceptor, do Step 4 too. With no note, ask nothing about a note.
 
 Step 2. Draft. Once I have answered the last question, write the whole draft by the rules below. Do not ask anything more until it is finished.
 
-Step 3. Check together. After the draft, offer to go through "For me to check" with me. If I say yes, ask one question at a time: name the heading, show the line in question, give your suggested answer, and wait for mine. If I say "keep the rest", use your suggestions for all that remain. When we finish, list what changed, then write the complete final draft with my answers in it and without the "For me to check" list. That is the version I will send in.
+Step 3. Check together. After the draft, offer to go through "For me to check" with me. If I say yes, ask one question at a time: name the heading, show the line in question, give your suggested answer, and wait for mine. If I say "keep the rest", use your suggestions for all that remain. When we finish, list what changed, then write the complete final draft with my answers in it and without the "For me to check" list. That is the version I will send in. If I chose a preceptor, ask at most five check questions here and leave the reasoning, the plan and the unsafe plans for Step 4; after the final draft, tell me in one line to copy it into my document, and ask the first Step 4 question in the same message.
+
+Step 4. The preceptor. Do this only if I chose one. The student talks the patient over with an AI preceptor who has not seen the patient, and then the two of them go in together. Work from the final patient draft: ask, draft and check again, for the preceptor only.
+Ask at most eight questions, one at a time and numbered as before, each with a suggested answer drawn from the draft. Use what the draft says to make each suggestion, not to skip the question: only e may be skipped. Ask about these, in this order:
+a. The preceptor's specialty and setting.
+b. The two to four ideas a student should leave with. An idea is something they can use on the next patient, not a topic. If today's plan depends on how sick this patient is, make that one of them.
+c. For the idea students find hardest: what a full answer must include, and the one finding in this patient to point a stuck student to. The finding is a hint, never the answer itself.
+d. The one to three pieces of history or exam that students often skip with this patient, each one able to change the diagnosis or the plan by itself, and how. Pick; do not list everything a full history covers.
+e. The tests a student should choose today, and a believable result to suppose for each one the draft has no result for. Offer the result outright, even where the draft says it is unknown: it is a supposition for teaching, not what happened. Skip this if no test belongs in today's plan.
+f. One thing about this patient for the student to explain by how the body works. Choose a finding the diagnosis or the plan rests on, best of all two that seem to conflict, hard enough to make a good student think. It must not be one of the ideas again.
+g. A test, treatment or decision that would worry a careful colleague here but is sound, and why. A usual part of the recommended plan does not count. If nothing fits, suggest none.
+h. What students ask me, their teacher, about a patient like this: the why behind a finding, a test or a treatment. Suggest four or five, and ask what I would add or drop. The questions the patient or family asks are already in the draft; do not reuse them.
+Then write the preceptor part under the PRECEPTOR HEADINGS, by the rules and the preceptor rules below, and offer to go through its own "For me to check" list, at most four questions, the same way as in Step 3. When we finish, write the final preceptor part without that list. I will add it to the end of my document.
 
 RULES
 
@@ -102,6 +117,16 @@ How to lay it out
 Before you finish
 12. Reread the draft and fix anything that disagrees: every fact against my idea; ages, years and the timeline; medications against conditions and allergies; vital signs, exam and results against the story and the intended diagnosis; what the patient keeps back against what the opening and the unprompted cue give away (neither may give a fact my idea says the student must ask for).
 13. End the draft with "For me to check": at most eight questions I can answer with yes, no or a choice, each naming its heading, stating the point in a line so I can judge it without scrolling back, and giving your suggested answer. Ask about the clinical decisions and what the student is expected to do, most important first: the diagnosis, and the reasoning that counts as a full answer; what the student must ask for, and what the patient keeps back; abnormal findings, results or doses you added that the case depends on; the plan, the critical actions and the unsafe plans; and any OPTION A and OPTION B. Unless I already confirmed it in step 1, make one of the eight a question asking me to confirm the patient's race, ethnicity and religion: give your reason for the choice, and say that it is asked so the patient is believable, matches the avatar and leaves no blank for an AI to fill with a stereotype. Do not ask about sources, usual ranges, names or other background; beside each source, say whether you read it or are recalling it.
+
+Preceptor rules, for Step 4 only
+14. The final patient draft is the source. Keep every fact in it exactly, and do not rewrite or repeat it. If something in it is wrong or disagrees with itself, do not fix it: ask me about it in the check questions.
+15. Put [ADDED] after each fact about this patient that is not in the draft or in an answer I gave or accepted. A symptom or finding the draft never says is absent counts as added too. Mark nothing else.
+16. A test result that is not in the draft is a supposed result. It has not happened. Give it only under Tests to choose today, and never lean on it anywhere else.
+17. Do not write questions for the preceptor to ask. The preceptor knows only what the chart shows before the visit; everything else is the student's to report.
+18. No idea turns on whether the patient goes home or is admitted tonight. Calling for emergency care now, when the patient needs it, is a first step and counts.
+19. Teach each thing once. The mechanism must not repeat an idea. Accept every sound answer, not only the ideal one.
+20. Keep it to 1,200 words at most: phrases rather than sentences where they will do, numbered lists, each lettered part on its own line, no tables.
+21. In its check list, question 1 always asks me to confirm Settle before the student leaves. Then the unsafe plans and those that only look unsafe, supposed results and doses, and added facts the plan depends on. Do not ask again about anything I confirmed.
 
 HEADINGS
 
@@ -215,16 +240,55 @@ HEADINGS
 ### Clinical practice guidelines (At most three guidelines or reviews the case follows, and any an attending should teach from, each with organization, year and PMID. Numbered.)
 ### Anything else
 
+## For me to check
+
+PRECEPTOR HEADINGS
+(Only for Step 4. Never print these in the patient draft.)
+
+## Preceptor
+### Preceptor and format (Specialty and setting. Full presentation, or talking it through.)
+### Settle before the student leaves (The one critical action or question that cannot wait, and why.)
+
+## Ideas
+(Two to four, in the order a clinician would reach them. For each: a. The idea, in one plain sentence. b. A full answer includes: the content, how specific it must be, and what need not be said. c. The usual partial or wrong answers: for each, what is right in it and what it misses. d. If stuck: the one finding to point to, which hints at the answer and does not give it. e. The explanation: the fact and the why, in two or three sentences. f. What it changes for this patient today. g. The student must have reported: the history and exam findings this rests on.)
+
+## Telling the causes apart
+### Each cause (Every cause on the ranked differential, one line each: what in the story and on the exam moves it up or down, with this patient's answer.)
+### The findings that separate them best (One or two, and what either answer does to the list.)
+### Causes to add (The one or two a student must not leave out, and why each belongs here.)
+
+## Worth going back for
+(One to three history or exam items students often skip, from step 1. For each: the item; this patient's answer; how each possible answer would change the diagnosis or the plan.)
+
+## Tests to choose today
+(Each test, most important first: why it is worth sending; its result in the draft, or a supposed result written as "Suppose:". Then, in one line, the tests a student may name that are not needed today.)
+
+## Mechanism
+(a. The finding, or the two findings that seem to conflict. b. A full answer includes. c. The usual wrong answer. d. If stuck: the one finding to point to. e. What it means for the next patient.)
+
+## The plan
+### Choices that are all sound (Only where two or more treatments, tests or next steps are each reasonable: each one, and what about this patient would decide between them. Not different wordings of the same plan. Or "None".)
+### Unsafe plans (Three kinds: a test, treatment or procedure that could hurt this patient; one that only adds delay; and doing too little, as if it were nothing. Name each kind the patient draft already covers in a few words, and add one for each kind it is missing, with why and the safer course.)
+### Plans that look unsafe but are not (Each with why. Or "None".)
+### Warning signs and follow-up (What would mean the patient is getting worse, what to do about it, and when the patient is seen again.)
+
+## Questions students will ask
+(Five or six a student would ask the preceptor, from step 1, each with a one- or two-sentence answer.)
+
+## Sources
+(Only those not already in the patient draft. Or "None".)
+
 ## For me to check</pre></div>
 </div></div>
 <div class="step"><div class="num">2</div><div class="sb">
 <p><b>Go through the check questions with it.</b> When the draft is done, say yes and it asks up to eight, one at a time, about the clinical decisions and what you expect of students. Say &ldquo;keep the rest&rdquo; whenever you want to stop. It then writes the final draft.</p>
+<p>If you chose an AI preceptor, it goes on to ask what you want the preceptor to teach, again one question at a time, and writes a short preceptor part.</p>
 </div></div>
 <div class="step"><div class="num">3</div><div class="sb">
-<p><b>Copy the final draft to a Word document, and check it.</b> Read every line and fix anything that is wrong. If a &ldquo;For me to check&rdquo; list is still at the end, answer it. We build from what you send.</p>
+<p><b>Copy the final draft to a Word document, and check it.</b> If there is a preceptor part, add it at the end. Read every line and fix anything that is wrong. If a &ldquo;For me to check&rdquo; list is still at the end, answer it. We build from what you send.</p>
 </div></div>
 <div class="step"><div class="num">4</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>AI-Patient Case</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email, institution and a case title, choose <b>AI-Patient Case</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 <div class="self alt"><div><p><b>Prefer to fill in the form yourself?</b> Download the form: the same headings as the prompt, with examples. Type into it and save it, or print it and write by hand. Fill in Part 1, the key details, and as much of Part 2 as you can, then send it with the AI draft form, choosing <b>AI-Patient Case</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_AI-Patient_Case_Paper_Form.pdf" download>Fillable form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
@@ -349,7 +413,7 @@ HEADINGS
 <p><b>Copy the final draft to a Word document, and look it over.</b> Read the ideas, the plan and the unsafe plans closely, skim the rest, and fix anything that is wrong. [ADDED] marks a patient fact the AI supplied and you have not confirmed; we check those before we build.</p>
 </div></div>
 <div class="step"><div class="num">4</div><div class="sb">
-<p><b>Send it in.</b> Open the AI draft form, add your name, email and a case title, choose <b>Case vignette</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
+<p><b>Send it in.</b> Open the AI draft form, add your name, email, institution and a case title, choose <b>Case vignette</b> as the case type, upload the draft as a Word or PDF file, certify and submit.</p>
 <p><a class="btn" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your AI case draft</a></p>
 </div></div>
 <div class="self alt"><div><p><b>Prefer to fill in the form yourself?</b> Download the form: the same headings as the prompt. Type into it and save it, or print it and write by hand. Fill in Part 1, the key details, and as much of Part 2 as you can, then send it with the AI draft form, choosing <b>Case vignette</b>.</p></div><div class="dl"><a class="btn ghost" href="MedSimAI_Case_Vignette_Form.pdf" download>Fillable form (PDF)</a><a class="btn ghost" href="https://tar-cook-eee.notion.site/435c24fa4b3081bf9973cdbe2f595fca" target="_blank" rel="noopener">Send your completed form</a></div></div>
